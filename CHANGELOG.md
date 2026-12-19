@@ -1,6 +1,12 @@
-# 时笺 · Android 版本记录
+# 时笺 · 版本记录
 
-## [0.4.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.4.1) · 界面适配与公开更新
+## [Windows 2026.12.19.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.4.1/Chronote-Windows-x64-2026.12.19.1.exe) · x64 桌面版
+
+- 以独立 EXE 提供完整桌面应用，包含 9 个内置插件和集成测验模块。
+- 去掉左上角三色装饰点，保留单行标题和可选桌宠。
+- 新用户直接运行。已有用户保存内容、退出程序后覆盖原 EXE。详见 [Windows 使用与升级说明](README.md#windows)。
+
+## [Android 0.4.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.4.1) · 界面适配与公开更新
 
 - 手机和平板按系统栏和屏幕开孔位置调整可用显示区域。键盘收起后重新计算页面高度。
 - 平板底部手势区域延续当前页面配色，侧栏背景延伸到屏幕边缘。支持经典和暖纸两种配色的明暗模式。
