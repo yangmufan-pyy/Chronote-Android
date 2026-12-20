@@ -1,5 +1,13 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.0 与 Windows 2026.12.19.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.0) · 同账号同步
+
+- 日程之外，新增备选箱、标签、自定义颜色、当日备注、随记、照片、分类、资料与草稿等记录的加密同步。
+- 行程、旅行、休闲、成长和 K 线数据可在同一账号的电脑、手机与平板间合并。安装和授权按设备管理。
+- 大文件分段提交，传输未完成时不替换已有文件。出现不同修改时，可以在设置中导出本机冲突副本。
+- 首次升级前请分别备份，登录会合并本地数据，删除也会同步。请阅读[同步范围与例外](README.md#sync)。
+- 新增[计划备选箱和标签图解](README.md#inbox)以及[九个插件的使用说明](README.md#plugins)。
+
 ## [Windows 2026.12.19.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.4.1/Chronote-Windows-x64-2026.12.19.1.exe) · x64 桌面版
 
 - 以独立 EXE 提供完整桌面应用，包含 9 个内置插件和集成测验模块。
