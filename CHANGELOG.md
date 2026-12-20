@@ -1,5 +1,12 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.2 与 Windows 2026.12.20.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.2) · 外观与统计
+
+- 新增[外观设置](README.md#looks)。Windows 保留左侧导航，支持图标、图文和悬浮侧栏。Android 可选顶部导航。按钮形状与主题可分别设置。
+- 经典、暖纸和冷光可以直接使用。时笺配色集提供五套可修改的明暗主题。支持纯色、毛玻璃、液态玻璃与主题导入导出。
+- [日程统计](README.md#charts)可查看计划数量、完成趋势和标签占比。长期目标、休闲清单、情绪和财务增加图表。
+- Windows 2026.12.20.1、Android 0.5.1 可以在应用内更新，旧版本请先备份再覆盖安装。
+
 ## [Android 0.5.1 与 Windows 2026.12.20.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.1) · 应用内更新
 
 - 在「设置 → 数据与更新」查看当前版本、上次检查时间、版本说明和下载进度。默认仅提示正式版，可单独开启测试版。
