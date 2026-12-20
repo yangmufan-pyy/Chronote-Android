@@ -1,5 +1,12 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.1 与 Windows 2026.12.20.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.1) · 应用内更新
+
+- 在「设置 → 数据与更新」查看当前版本、上次检查时间、版本说明和下载进度。默认仅提示正式版，可单独开启测试版。
+- Windows 增加应用内提醒、发布清单签名验证、保存后原位替换和自动重启。
+- Android 手机和平板在应用内下载，校验后直接打开系统安装确认。保留系统授权和取消选项。
+- 从旧版升级请先手动覆盖安装一次。详见 [Windows 说明](README.md#windows) 和 [Android 说明](README.md#install)。
+
 ## [Android 0.5.0 与 Windows 2026.12.19.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.0) · 同账号同步
 
 - 日程之外，新增备选箱、标签、自定义颜色、当日备注、随记、照片、分类、资料与草稿等记录的加密同步。
