@@ -1,5 +1,10 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.4 与 Windows 2026.12.21.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.4) · 桌面图标
+
+- Windows 快捷方式图标去除多余透明边距，适配不同显示缩放。
+- Android 手机和平板使用自适应图标，绿色背景随桌面图标形状铺满。原有纸笺和时钟图案保留。
+
 ## [Android 0.5.3 与 Windows 2026.12.21.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.3) · 顶栏、底栏与设置标签
 
 - Windows 标题栏和 Android 手机、平板状态栏与页面上沿采用相同的颜色。切换主题、材质或明暗模式时自动更新。
