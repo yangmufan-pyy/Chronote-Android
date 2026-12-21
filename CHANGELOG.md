@@ -1,9 +1,11 @@
 # 时笺 · 版本记录
 
-## [Android 0.5.3 与 Windows 2026.12.21.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.3) · 顶栏跟随主题
+## [Android 0.5.3 与 Windows 2026.12.21.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.3) · 顶栏、底栏与设置标签
 
 - Windows 标题栏和 Android 手机、平板状态栏与页面上沿采用相同的颜色。切换主题、材质或明暗模式时自动更新。
 - 液态玻璃使用当前主题的环境光色，从顶栏平滑过渡到页面流光。平板左栏上方的状态栏也保持同色。
+- 安卓底部手势区根据悬浮或贴底布局，分别与页面背景或导航面板衔接。
+- 设置页的五个标签共用圆角底栏，短下划线标出当前选项。
 - 无需重新设置主题或安装配色集。Windows 的三种导航布局仍在左侧。
 
 ## [Android 0.5.2 与 Windows 2026.12.20.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.2) · 外观与统计
