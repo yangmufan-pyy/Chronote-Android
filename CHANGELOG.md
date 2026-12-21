@@ -1,5 +1,9 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.7](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.7) · 测验同步修复
+
+手机和平板打开「每日测验」后会核对缺失的作答、批改与成长记录。也可点「核对云端作答」手动检查。题包仍在时，缺失的本机草稿不会触发云端删除。请直接覆盖安装，保留原有数据。Windows 版沿用 2026.12.22.1。
+
 ## [Android 0.5.6 与 Windows 2026.12.22.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.6) · 学习同步与雅思写作
 
 - 每日测验自动保存草稿。登录同一工作区后，电脑、手机和平板可接续作答，批改和成长记录随草稿同步。
