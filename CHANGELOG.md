@@ -1,5 +1,14 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.6 与 Windows 2026.12.22.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.6) · 学习同步与雅思写作
+
+- 每日测验自动保存草稿。登录同一工作区后，电脑、手机和平板可接续作答，批改和成长记录随草稿同步。
+- 雅思写作在宽屏左右分栏，手机上下分区。批改直接显示在答案下方，包含四项估分、逐句精批、结构与逻辑、语言提升、两版范文、学习建议和成长记录。
+- 内置 [ielts-writing v1.0.0](https://github.com/YANZHANLIN/ielts-claude-skills) 写作规则。按 7.5+ 目标提供建议，分数仅供练习参考。专项练习、图表依据不足时不估整篇总分。
+- 优化 Windows 任务栏图标。
+
+在「设置 → 数据与更新 → 软件更新」检查更新。使用批改前，在当前设备的「设置 → AI 助手」配置 DeepSeek 官方接口、模型及密钥。确认批改后，题目、作答和填写的图表事实将发送给 DeepSeek，一次完整批改使用三次 API 请求，费用由个人账户承担。
+
 ## [Android 0.5.4 与 Windows 2026.12.21.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.4) · 桌面图标
 
 - Windows 快捷方式图标去除多余透明边距，适配不同显示缩放。
