@@ -1,5 +1,11 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.13](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.13) · 手机与平板分别适配
+
+- 手机使用带细灰边的白色双环，白色底板上也能看清。
+- 平板沿用 0.5.11 的纯白透明图标。系统报告的最小宽度达到 600 dp 时，自动使用平板资源。
+- 已安装 0.5.12 的平板可以直接覆盖更新。Windows 仍为 2026.12.24.3。
+
 ## [Android 0.5.12](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.12) · 修复白底图标
 
 - 普通图标和圆形图标的白色双环增加细灰边，解决部分桌面显示空白白圆的问题。

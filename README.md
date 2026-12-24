@@ -6,8 +6,8 @@
 
 | 设备 | 下载完整应用 | 使用说明 |
 | --- | --- | --- |
-| Windows 电脑 · x64 | **[下载 EXE · 2026.12.24.3 · 52.85 MiB](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.12/Chronote-Windows-x64-2026.12.24.3.exe)** | [运行、升级与数据目录](#windows) |
-| Android 手机和平板 · 8.0 及以上 | **[下载 APK · 0.5.12 · 7.02 MiB](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.12/Chronote-0.5.12.apk)** | [安装与更新](#install) |
+| Windows 电脑 · x64 | **[下载 EXE · 2026.12.24.3 · 52.85 MiB](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.13/Chronote-Windows-x64-2026.12.24.3.exe)** | [运行、升级与数据目录](#windows) |
+| Android 手机和平板 · 8.0 及以上 | **[下载 APK · 0.5.13 · 7.03 MiB](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.13/Chronote-0.5.13.apk)** | [安装与更新](#install) |
 
 [全部发布版本](https://github.com/yangmufan-pyy/Chronote-Android/releases) · [更新记录](CHANGELOG.md) · [备份与隐私](#backup)
 
@@ -99,7 +99,7 @@
 - **从 2026.12.20.1 起**　启动时和运行期间会检查新版本。点窗口里的版本提示，或进入「设置 → 数据与更新 → 软件更新」。确认版本和说明后点「下载并重启更新」。应用先验证签名清单、文件大小和 SHA-256，再保存并关闭窗口，替换原 EXE 后重新打开。保存被取消或下载校验失败时不会替换。
 - **找不到提醒**　先核对当前版本、网络与「新版本提醒」开关。只有更高版本才会提示，程序彻底退出时不会常驻检查。应用所在文件夹需要可写。使用只读目录时可先把 EXE 放入自己的应用文件夹，再修改快捷方式。
 
-**文件核对。** Windows 版尚未使用代码签名证书。请从本仓库下载，并核对 [Windows SHA-256 校验文件](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.12/Chronote-Windows-x64-2026.12.24.3.exe.sha256)。在下载文件夹打开 PowerShell，执行下列命令。若摘要不一致，请勿运行。
+**文件核对。** Windows 版尚未使用代码签名证书。请从本仓库下载，并核对 [Windows SHA-256 校验文件](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.13/Chronote-Windows-x64-2026.12.24.3.exe.sha256)。在下载文件夹打开 PowerShell，执行下列命令。若摘要不一致，请勿运行。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.24.3.exe"
@@ -128,13 +128,13 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.24.3
 3. 已经装过时笺时，选择「更新」或「安装」覆盖原版。**不要先卸载或清除应用存储**，否则本机记录可能丢失。升级前可先[导出备份](#backup)。
 4. 打开「设置 → 数据与更新」核对版本。首次启动选择「在本机使用」，到「设置 → 通用」选择时区，在「设置 → 外观」选择主题。
 
-**透明桌面入口**　从 0.5.12 起，白色双环加了细灰边，白底也能看清。如果你用深色壁纸，喜欢纯白线条，可以长按桌面空白处，打开「小组件」或「桌面挂件」，找到「时笺 · 透明双环」并添加。点双环即可打开应用。部分兼容环境可能不提供小组件。
+**透明桌面入口**　从 0.5.13 起，手机的白色双环加了细灰边，平板保留纯白透明图案。如果你用深色壁纸，喜欢纯白线条，可以长按桌面空白处，打开「小组件」或「桌面挂件」，找到「时笺 · 透明双环」并添加。点双环即可打开应用。部分兼容环境可能不提供小组件。
 
 ### 以后怎样更新
 
 <img src="images/update.png" width="305" alt="时笺软件更新卡片，当前版本、上次检查、接收测试版和新版本提醒两个开关">
 
-- **从 0.5.0 及更早版本升级**　旧版仍可能打开「下载」文件夹。按照上面的步骤手动覆盖安装一次 0.5.12，保留原有资料。
+- **从 0.5.0 及更早版本升级**　旧版仍可能打开「下载」文件夹。按照上面的步骤手动覆盖安装一次 0.5.13，保留原有资料。
 - **从 0.5.1 起**　进入「设置 → 数据与更新 → 软件更新」，点「检查更新」。有新版时点「下载并安装」。下载在应用内完成，可看到实际进度。首次若系统要求允许时笺安装应用，授权后返回时笺，在系统窗口确认「更新」。无需挑选保存目录。取消安装后可在同一处重试。
 - **接收测试版**　默认关闭。电脑、手机和平板分别设置。开启后会同时检查 GitHub 最近发布中的预发布版本。关闭后只检查正式版，已安装的测试版不会降级，等到有更高版本再更新。
 - 检查版本和下载无需登录时笺账号。若提示网络错误，请稍后重试。若提示签名不匹配，请保留原应用，核实文件来源和包名。
@@ -148,7 +148,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.24.3
 在下载目录打开 PowerShell，运行以下命令。核对其他版本时替换文件名。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-0.5.12.apk"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-0.5.13.apk"
 ```
 
 将输出中的 Hash 与同一发布页的 `SHA256SUMS.txt` 中 APK 对应的一行比较。若不同，请重新下载。
