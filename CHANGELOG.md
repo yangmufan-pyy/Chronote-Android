@@ -1,5 +1,11 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.11 与 Windows 2026.12.24.3](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.11) · 透明双环图标
+
+- 图标去掉下方的花体字，只保留白色双环线条。应用名称仍为「时笺 · Chronote」。
+- Windows 窗口和任务栏直接读取与程序图标相同的透明图层。
+- 手机和平板的常规图标、圆形图标均改用透明 PNG。部分系统桌面或兼容环境可能自行添加底板。
+
 ## [Android 0.5.10 与 Windows 2026.12.24.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.10) · 时笺新图标
 
 - 时笺换用透明底的白色 ONO 双环简标，下方配小写手写体 chronote。深色壁纸下白色线条更清晰。
