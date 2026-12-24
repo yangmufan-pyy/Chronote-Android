@@ -1,5 +1,11 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.9](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.9) · 「更多」分级导航
+
+- 手机和平板的「更多」按学习与练习、目标与成长、行程与旅行、生活趋势、休闲娱乐分组，只显示已启用的功能。
+- 收起时预览组内名称，展开后查看用途。再次打开菜单时，自动展开当前页面所在分类并标记当前位置。
+- 「插件库」固定在菜单底部，方便添加或管理功能。Windows 版沿用 2026.12.24.1。
+
 ## [Android 0.5.8 与 Windows 2026.12.24.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.8) · 随记与插件库
 
 - 插件库新增搜索和折叠分类，输入「雅思」等关键词即可找到相关功能。
