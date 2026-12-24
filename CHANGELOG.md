@@ -1,5 +1,11 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.16 和 Windows 2026.12.25.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.16)
+
+- 设置的外观页可命名和编辑自定义色组，分别保存浅色、深色配色。
+- 安卓学习页将栏目、导入操作和外部工具分开显示。
+- 安卓手机和平板分别提供安装包。旧版请按设备手动覆盖安装一次。
+
 ## [Android 0.5.13](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.13) · 手机与平板分别适配
 
 - 手机使用带细灰边的白色双环，白色底板上也能看清。
