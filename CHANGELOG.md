@@ -1,5 +1,11 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.10 与 Windows 2026.12.24.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.10) · 时笺新图标
+
+- 时笺换用透明底的白色 ONO 双环简标，下方配小写手写体 chronote。深色壁纸下白色线条更清晰。
+- Windows 桌面快捷方式、窗口和任务栏同步更新。手机和平板的桌面图标适配圆形和圆角遮罩。
+- 此次更新仅调整图标。手机和平板可在「设置 → 数据与更新 → 软件更新」中检查更新，直接覆盖安装，保留原有资料。
+
 ## [Android 0.5.9](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.9) · 「更多」分级导航
 
 - 手机和平板的「更多」按学习与练习、目标与成长、行程与旅行、生活趋势、休闲娱乐分组，只显示已启用的功能。
