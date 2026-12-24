@@ -6,9 +6,9 @@
 
 | 设备 | 下载完整应用 | 使用说明 |
 | --- | --- | --- |
-| Windows 电脑 · x64 | **[下载 EXE · 2026.12.25.1 · 52.85 MiB](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.16/Chronote-Windows-x64-2026.12.25.1.exe)** | [运行、升级与数据目录](#windows) |
-| Android 手机 | **[下载手机 APK · 0.5.16](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.16/Chronote-0.5.16-phone.apk)** | [白底黑线图标](#install) |
-| Android 平板、兼容 APK 的鸿蒙平板 | **[下载平板 APK · 0.5.16](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.16/Chronote-0.5.16-tablet.apk)** | [透明白线图标](#install) |
+| Windows 电脑 · x64 | **[下载 EXE · 2026.12.25.2 · 52.85 MiB](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.17/Chronote-Windows-x64-2026.12.25.2.exe)** | [运行、升级与数据目录](#windows) |
+| Android 手机 | **[下载手机 APK · 0.5.17](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.17/Chronote-0.5.17-phone.apk)** | [白底黑线图标](#install) |
+| Android 平板、兼容 APK 的鸿蒙平板 | **[下载平板 APK · 0.5.17](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.17/Chronote-0.5.17-tablet.apk)** | [透明白线图标](#install) |
 
 [全部发布版本](https://github.com/yangmufan-pyy/Chronote-Android/releases) · [更新记录](CHANGELOG.md) · [备份与隐私](#backup)
 
@@ -63,7 +63,7 @@
 
 设置页顶部的圆角栏包含五个标签，短下划线标出当前选项。
 
-**我的色组**　点「新建色组」，填写名称，分别调整浅色和深色下的强调色、背景、前景、面板、环境光与高光。使用 RGB 滑杆或输入六位 HEX 色值，点「保存并应用」。点色组名称即可切换，点「编辑」可改名、调色或删除。切换色组保留字体、材质与导航布局。
+**我的色组**　点「新建色组」，填写名称，分别调整浅色和深色下的强调色、背景、前景、面板、环境光与高光。使用 RGB 滑杆或输入六位 HEX 色值，点「保存并应用」。点色组名称即可切换，点「编辑」可改名、调色或删除。切换色组保留字体、材质与导航布局。电脑、手机和平板均更新后，登录同一账号并开启同步，已有色组自动合并。色组名称、浅色和深色配色、当前选用的色组和删除操作都会同步。
 
 默认保留原来的图文导航。想做一套自己的主题，可以从下面两种搭配开始。
 
@@ -102,10 +102,10 @@
 - **从 2026.12.20.1 起**　启动时和运行期间会检查新版本。点窗口里的版本提示，或进入「设置 → 数据与更新 → 软件更新」。确认版本和说明后点「下载并重启更新」。应用先验证签名清单、文件大小和 SHA-256，再保存并关闭窗口，替换原 EXE 后重新打开。保存被取消或下载校验失败时不会替换。
 - **找不到提醒**　先核对当前版本、网络与「新版本提醒」开关。只有更高版本才会提示，程序彻底退出时不会常驻检查。应用所在文件夹需要可写。使用只读目录时可先把 EXE 放入自己的应用文件夹，再修改快捷方式。
 
-**文件核对。** Windows 版尚未使用代码签名证书。请从本仓库下载，并核对 [Windows SHA-256 校验文件](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.16/Chronote-Windows-x64-2026.12.25.1.exe.sha256)。在下载文件夹打开 PowerShell，执行下列命令。若摘要不一致，请勿运行。
+**文件核对。** Windows 版尚未使用代码签名证书。请从本仓库下载，并核对 [Windows SHA-256 校验文件](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.17/Chronote-Windows-x64-2026.12.25.2.exe.sha256)。在下载文件夹打开 PowerShell，执行下列命令。若摘要不一致，请勿运行。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.25.1.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.25.2.exe"
 ```
 
 ### 数据存在哪里
@@ -137,8 +137,8 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.25.1
 
 <img src="images/update.png" width="305" alt="时笺软件更新卡片，当前版本、上次检查、接收测试版和新版本提醒两个开关">
 
-- **升级到 0.5.16**　旧版安卓共用更新通道，请手动下载上方对应设备的 APK 覆盖安装一次。
-- **从 0.5.16 起**　进入「设置 → 数据与更新 → 软件更新」，点「检查更新」。有新版时点「下载并安装」。下载在应用内完成，可看到实际进度。首次若系统要求允许时笺安装应用，授权后返回时笺，在系统窗口确认「更新」。无需挑选保存目录。取消安装后可在同一处重试。
+- **升级到 0.5.17**　打开「设置 → 数据与更新 → 检查更新」，按提示下载并确认安装。旧版自动使用通用包，0.5.16 分包版继续接收对应设备的更新。
+- **从 0.5.17 起**　进入「设置 → 数据与更新 → 软件更新」，点「检查更新」。有新版时点「下载并安装」。下载在应用内完成，可看到实际进度。首次若系统要求允许时笺安装应用，授权后返回时笺，在系统窗口确认「更新」。无需挑选保存目录。取消安装后可在同一处重试。
 - **接收测试版**　默认关闭。电脑、手机和平板分别设置。开启后会同时检查 GitHub 最近发布中的预发布版本。关闭后只检查正式版，已安装的测试版不会降级，等到有更高版本再更新。
 - 检查版本和下载无需登录时笺账号。若提示网络错误，请稍后重试。若提示签名不匹配，请保留原应用，核实文件来源和包名。
 - 「新版本提醒」开启后，应用打开时检查版本。系统允许且有网络时，后台约每 6 小时检查一次。允许系统通知后才能收到后台提醒，省电策略可能延迟提醒。关掉提醒仍可手动检查。
@@ -151,7 +151,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.25.1
 在下载目录打开 PowerShell，运行以下命令。核对其他版本时替换文件名。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-0.5.16-phone.apk"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-0.5.17-phone.apk"
 ```
 
 将输出中的 Hash 与同一发布页的 `SHA256SUMS.txt` 中 APK 对应的一行比较。若不同，请重新下载。

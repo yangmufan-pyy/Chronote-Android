@@ -1,5 +1,10 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.17 和 Windows 2026.12.25.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.17)
+
+- 自定义色组在同一账号下加密同步，支持已有色组合并、改名、调色、切换和删除。
+- 旧版安卓可在「数据与更新」获取通用安装包，手机、平板分包继续使用各自的更新包。
+
 ## [Android 0.5.16 和 Windows 2026.12.25.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.16)
 
 - 设置的外观页可命名和编辑自定义色组，分别保存浅色、深色配色。
