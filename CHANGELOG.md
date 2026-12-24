@@ -1,5 +1,11 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.12](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.12) · 修复白底图标
+
+- 普通图标和圆形图标的白色双环增加细灰边，解决部分桌面显示空白白圆的问题。
+- 新增「时笺 · 透明双环」桌面小组件。适合深色壁纸，轻点纯白双环即可打开时笺。
+- Windows 仍为 2026.12.24.3，无需重新安装。
+
 ## [Android 0.5.11 与 Windows 2026.12.24.3](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.11) · 透明双环图标
 
 - 图标去掉下方的花体字，只保留白色双环线条。应用名称仍为「时笺 · Chronote」。
