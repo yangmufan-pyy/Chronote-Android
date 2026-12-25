@@ -1,5 +1,11 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.18 和 Windows 2026.12.25.3](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.18)
+
+- 启动时逐笔写出 Chronote，字母 ono 变成双环图标，再过渡到日程首页。笔迹和背景跟随当前主题。
+- 支持轻触、点击或按键跳过。「设置 → 外观 → 高级」可在本机关闭启动动画。系统启用减少动态效果时自动跳过。
+- 使用屏幕刷新回调实时绘制。实际帧率取决于设备、系统设置和 WebView。
+
 ## [Android 0.5.17 和 Windows 2026.12.25.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.17)
 
 - 自定义色组在同一账号下加密同步，支持已有色组合并、改名、调色、切换和删除。
