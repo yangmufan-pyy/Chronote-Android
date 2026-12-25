@@ -1,5 +1,10 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.20 和 Windows 2026.12.25.5](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.20)
+
+- 启动时让双环图标引出第一笔，手写部分约 2.75 秒。启动底色跟随深浅主题，减少窗口切换时的闪白。
+- 提前准备画布和日程首页，让收笔、双环成形和落位连贯起来。轻触或按键仍可跳过动画。
+
 ## [Android 0.5.19 和 Windows 2026.12.25.4](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.19)
 
 - 约 2.75 秒写完 Chronote。手写时只补画新笔迹，暂停背景流光重绘，首页进入时去掉全屏动态模糊。
