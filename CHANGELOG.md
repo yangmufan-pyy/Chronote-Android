@@ -1,5 +1,10 @@
 # 时笺 · 版本记录
 
+## [Android 0.5.19 和 Windows 2026.12.25.4](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.19)
+
+- 约 2.75 秒写完 Chronote。手写时只补画新笔迹，暂停背景流光重绘，首页进入时去掉全屏动态模糊。
+- 安卓手机、平板和通用包统一使用白底黑线双环，避免白色桌面底板遮住白色线条。电脑版图标不变。
+
 ## [Android 0.5.18 和 Windows 2026.12.25.3](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v0.5.18)
 
 - 启动时逐笔写出 Chronote，字母 ono 变成双环图标，再过渡到日程首页。笔迹和背景跟随当前主题。
