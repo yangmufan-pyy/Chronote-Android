@@ -1,5 +1,12 @@
 # 时笺 · 版本记录
 
+## [时笺 1.6.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.2)
+
+- 启动时，Chronote 手写时长从 2.75 秒缩短至约 1 秒。中间连笔提速，转弯和收笔放缓，最后补上 t 的横笔。
+- 完整字样停留约 0.2 秒，再收成双环过渡到首页。保留深浅主题适配、跳过和关闭动画的选项。
+
+Windows 内部构建号为 2026.12.26.4，Android 版本代码为 29。
+
 ## [时笺 1.6.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.1)
 
 - 在「每日测验 → 历史习题」选择「昨天」，勾选「只看已批改」，就能直接复盘，无需切换日程日期。
