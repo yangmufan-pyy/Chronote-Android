@@ -6,9 +6,11 @@
 
 | 设备 | 下载完整应用 | 使用说明 |
 | --- | --- | --- |
-| Windows 电脑 · x64 | **[下载 EXE · 2026.12.25.5 · 52.87 MiB](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.20/Chronote-Windows-x64-2026.12.25.5.exe)** | [运行、升级与数据目录](#windows) |
-| Android 手机 | **[下载手机 APK · 0.5.20](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.20/Chronote-0.5.20-phone.apk)** | [白底黑线图标](#install) |
-| Android 平板、兼容 APK 的鸿蒙平板 | **[下载平板 APK · 0.5.20](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.20/Chronote-0.5.20-tablet.apk)** | [白底黑线图标](#install) |
+| Windows 电脑 · x64 | **[下载 EXE · 1.6.0 · 52.90 MiB](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.0/Chronote-Windows-x64-2026.12.26.2.exe)** | [运行、升级与数据目录](#windows) |
+| Android 手机 | **[下载手机 APK · 1.6.0](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.0/Chronote-1.6.0-phone.apk)** | [白底黑线图标](#install) |
+| Android 平板、兼容 APK 的鸿蒙平板 | **[下载平板 APK · 1.6.0](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.0/Chronote-1.6.0-tablet.apk)** | [白底黑线图标](#install) |
+
+**1.6.0 正式版**　随记里点心形收藏重要记录。插件库新增闹钟，能写下响铃时要做的事。已安装时笺可在「设置 → 数据与更新」检查更新，无需开启测试版。
 
 **启动动画**　打开时笺，双环沿弧线缩到第一笔的位置，约 2.75 秒写完 Chronote。中间的 ono 随后收拢成双环，落在首页的应用名称旁。背景和笔色跟随主题。轻触、点击或按键可跳过，在「设置 → 外观 → 高级」可关闭。
 
@@ -104,10 +106,10 @@
 - **从 2026.12.20.1 起**　启动时和运行期间会检查新版本。点窗口里的版本提示，或进入「设置 → 数据与更新 → 软件更新」。确认版本和说明后点「下载并重启更新」。应用先验证签名清单、文件大小和 SHA-256，再保存并关闭窗口，替换原 EXE 后重新打开。保存被取消或下载校验失败时不会替换。
 - **找不到提醒**　先核对当前版本、网络与「新版本提醒」开关。只有更高版本才会提示，程序彻底退出时不会常驻检查。应用所在文件夹需要可写。使用只读目录时可先把 EXE 放入自己的应用文件夹，再修改快捷方式。
 
-**文件核对。** Windows 版尚未使用代码签名证书。请从本仓库下载，并核对 [Windows SHA-256 校验文件](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v0.5.20/Chronote-Windows-x64-2026.12.25.5.exe.sha256)。在下载文件夹打开 PowerShell，执行下列命令。若摘要不一致，请勿运行。
+**文件核对。** Windows 版尚未使用代码签名证书。请从本仓库下载，并核对 [Windows SHA-256 校验文件](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.0/Chronote-Windows-x64-2026.12.26.2.exe.sha256)。在下载文件夹打开 PowerShell，执行下列命令。若摘要不一致，请勿运行。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.25.5.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.26.2.exe"
 ```
 
 ### 数据存在哪里
@@ -139,8 +141,9 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.25.5
 
 <img src="images/update.png" width="305" alt="时笺软件更新卡片，当前版本、上次检查、接收测试版和新版本提醒两个开关">
 
-- **升级到 0.5.20**　打开「设置 → 数据与更新 → 检查更新」，按提示下载并确认安装。旧版自动使用通用包，已分包的版本继续接收对应设备的更新。
+- **升级到 1.6.0**　打开「设置 → 数据与更新 → 检查更新」，按提示下载并确认安装。旧版自动使用通用包，已分包的版本继续接收对应设备的更新。
 - **从 0.5.17 起**　进入「设置 → 数据与更新 → 软件更新」，点「检查更新」。有新版时点「下载并安装」。下载在应用内完成，可看到实际进度。首次若系统要求允许时笺安装应用，授权后返回时笺，在系统窗口确认「更新」。无需挑选保存目录。取消安装后可在同一处重试。
+- **版本号**　从 1.6.0 起三端统一显示版本。末位从 0 到 10，1.6.10 的下一版为 1.7.0。Windows 安装包仍用日期构建号，1.6.0 对应 2026.12.26.2。
 - **接收测试版**　默认关闭。电脑、手机和平板分别设置。开启后会同时检查 GitHub 最近发布中的预发布版本。关闭后只检查正式版，已安装的测试版不会降级，等到有更高版本再更新。
 - 检查版本和下载无需登录时笺账号。若提示网络错误，请稍后重试。若提示签名不匹配，请保留原应用，核实文件来源和包名。
 - 「新版本提醒」开启后，应用打开时检查版本。系统允许且有网络时，后台约每 6 小时检查一次。允许系统通知后才能收到后台提醒，省电策略可能延迟提醒。关掉提醒仍可手动检查。
@@ -153,7 +156,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.25.5
 在下载目录打开 PowerShell，运行以下命令。核对其他版本时替换文件名。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-0.5.20-phone.apk"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-1.6.0-phone.apk"
 ```
 
 将输出中的 Hash 与同一发布页的 `SHA256SUMS.txt` 中 APK 对应的一行比较。若不同，请重新下载。
@@ -202,6 +205,9 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-0.5.20-phone.apk"
 
 进入「随记 → 日记总结」，在「生活」和「工作」间选择。点「新建」后输入标题、日期、正文，按需插图。工作日记可以在新建时先选分类。
 
+- **收藏**　在列表或编辑工具栏点心形，实心表示已收藏，再点取消。新建时可以先点心形，保存记录后生效。日记和旅行记录都能收藏。
+- **只看收藏**　查看当前分区的收藏，可以继续按关键词或分类查找。再次点击恢复全部。收藏和取消收藏不会修改正文。设备都升级到 1.6.0 并登录同一账号后，收藏会随记录同步。
+
 - **插图**可直接拖入照片，也可点「插入照片」。按住照片右上角的手柄可调整顺序。跨应用拖放需要来源应用和系统支持。
 - **字数**显示在正文下方，不含标题、照片说明与空白字符。
 - **保存**、撤销和重做固定在编辑区左上角。看到「已保存」后再退出，切换记录时留意未保存提示。
@@ -210,6 +216,8 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-0.5.20-phone.apk"
 
 <a id="plugins"></a>
 ## 插件与学习
+
+**闹钟**　在「设置 → 插件」搜索并启用闹钟。可填写待办说明、按星期重复、导入本地铃声和切换振动。设备允许读取 vivo《新世界》时优先使用，找不到时用系统默认铃声。闹钟只在本机生效。Windows 需保持唤醒且时笺运行，安卓需允许通知及闹钟提醒。鸿蒙兼容环境建议先锁屏试响。
 
 **手机和平板上的「更多」**　点分类标题展开，收起时也能看到组内的功能名称。写雅思作文、看批改，选「学习与练习 → 每日测验」。找不到入口时，可从菜单底部的「插件库」检查相应插件是否已启用。
 
@@ -315,7 +323,7 @@ Windows 和 Android 平板可在「设置 → 插件」中启用桌宠，选择�
 | 范围 | 同步内容 |
 | --- | --- |
 | 日程 | 任务、重复与完成状态、备选任务、当日备注、标签与颜色 |
-| 随记与学习 | 生活和工作日记、旅行记录、照片、已保存的总结和手账、分类、时笺内导入的资料、题包与已保存的草稿 |
+| 随记与学习 | 生活和工作日记、旅行记录、收藏标记、照片、已保存的总结和手账、分类、时笺内导入的资料、题包与已保存的草稿 |
 | 其他插件 | 交通班次、旅行攻略和地点、休闲清单、目标、职业阶段、人生事件、情绪评估和财务来源与流水 |
 | 偏好 | 明暗模式、经典或暖纸基础配色、语言、城市、校徽和兼容设备的桌宠选择 |
 
