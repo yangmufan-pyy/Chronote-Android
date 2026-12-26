@@ -8,9 +8,9 @@
 | --- | --- | --- |
 | Windows 电脑 · x64 | **[下载 EXE · 1.6.3 · 52.91 MiB](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.3/Chronote-Windows-x64-2026.12.26.5.exe)** | [运行、升级与数据目录](#windows) |
 | Android 手机 | **[下载手机 APK · 1.6.3](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.3/Chronote-1.6.3-phone.apk)** | [白底黑线图标](#install) |
-| Android 平板、兼容 APK 的鸿蒙平板 | **[下载平板 APK · 1.6.3](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.3/Chronote-1.6.3-tablet.apk)** | [白底黑线图标](#install) |
+| Android 平板、兼容 APK 的鸿蒙平板 | **[下载平板 APK · 1.6.4](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.4/Chronote-1.6.4-tablet.apk)** | [白底黑线图标](#install) |
 
-**1.6.3 正式版**　平板闹钟支持滚轮和键盘输入，横屏时也能看到完整的确认按钮。手机和平板启动时提前应用主题色，减少闪白。已安装时笺可在「设置 → 数据与更新」检查更新，无需开启测试版。
+**1.6.4 平板正式版**　优化鸿蒙兼容环境和 Android 平板从系统启动窗口到双环的过渡，减少手写动画前的白闪。桌面图标和手写速度不变。平板可在「设置 → 数据与更新」检查更新，无需开启测试版。手机和 Windows 仍为 1.6.3。
 
 **启动动画**　打开时笺，双环沿弧线缩到第一笔的位置，顺势写出 Chronote。完整字样停留约 0.2 秒，中间的 ono 随后收拢成双环，落在首页的应用名称旁。背景和笔色跟随主题。轻触、点击或按键可跳过，在「设置 → 外观 → 高级」可关闭。
 
@@ -141,9 +141,9 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.26.5
 
 <img src="images/update.png" width="305" alt="时笺软件更新卡片，当前版本、上次检查、接收测试版和新版本提醒两个开关">
 
-- **升级到 1.6.3**　打开「设置 → 数据与更新 → 检查更新」，按提示下载并确认安装。旧版自动使用通用包，已分包的版本继续接收对应设备的更新。
+- **平板升级到 1.6.4**　打开「设置 → 数据与更新 → 检查更新」，按提示下载并确认安装。旧版可使用通用包，已分包的版本继续接收对应设备的更新。
 - **从 0.5.17 起**　进入「设置 → 数据与更新 → 软件更新」，点「检查更新」。有新版时点「下载并安装」。下载在应用内完成，可看到实际进度。首次若系统要求允许时笺安装应用，授权后返回时笺，在系统窗口确认「更新」。无需挑选保存目录。取消安装后可在同一处重试。
-- **版本号**　从 1.6.0 起三端统一显示版本。末位从 0 到 10，1.6.10 的下一版为 1.7.0。Windows 安装包仍用日期构建号，1.6.3 对应 2026.12.26.5。
+- **版本号**　末位从 0 到 10，1.6.10 的下一版为 1.7.0。单端修复时其他设备保留原版本。Windows 安装包仍用日期构建号，1.6.3 对应 2026.12.26.5。
 - **接收测试版**　默认关闭。电脑、手机和平板分别设置。开启后会同时检查 GitHub 最近发布中的预发布版本。关闭后只检查正式版，已安装的测试版不会降级，等到有更高版本再更新。
 - 检查版本和下载无需登录时笺账号。若提示网络错误，请稍后重试。若提示签名不匹配，请保留原应用，核实文件来源和包名。
 - 「新版本提醒」开启后，应用打开时检查版本。系统允许且有网络时，后台约每 6 小时检查一次。允许系统通知后才能收到后台提醒，省电策略可能延迟提醒。关掉提醒仍可手动检查。
@@ -156,7 +156,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.26.5
 在下载目录打开 PowerShell，运行以下命令。核对其他版本时替换文件名。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-1.6.3-phone.apk"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-1.6.4-tablet.apk"
 ```
 
 将输出中的 Hash 与同一发布页的 `SHA256SUMS.txt` 中 APK 对应的一行比较。若不同，请重新下载。
