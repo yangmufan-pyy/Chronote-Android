@@ -1,5 +1,12 @@
 # 时笺 · 版本记录
 
+## [时笺 1.6.3](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.3)
+
+- 平板闹钟使用随主题变化的 24 小时时间选择器，支持上下滑动和键盘输入。修复横屏、分屏下确认按钮被裁切的问题。
+- 手机和平板启动时提前应用主题色，在页面就绪后衔接双环和手写动画，减少闪白。修复重复窗口尺寸通知导致的动画中断，保留约一秒的手写节奏。
+
+Windows 内部构建号为 2026.12.26.5，Android 版本代码为 30。
+
 ## [时笺 1.6.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.2)
 
 - 启动时，Chronote 手写时长从 2.75 秒缩短至约 1 秒。中间连笔提速，转弯和收笔放缓，最后补上 t 的横笔。
