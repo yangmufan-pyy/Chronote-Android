@@ -2,6 +2,8 @@
 
 **把常做的事放进备选箱，等有空再排进今天。** 每周练三次听力，哪三天取决于课表。把练习步骤和标签写一次，以后选中日期点「安排」就行。固定在工作日晨读的任务则可以按周自动重复。
 
+[英语学习插件测试版](ENGLISH.md) · 原始项目 [温故 WooGood](https://github.com/JayCurly/woogood) 由 [@JayCurly](https://github.com/JayCurly) 创作。详见[贡献来源](CONTRIBUTORS.md)和[开源许可](THIRD_PARTY_ENGLISH.txt)。
+
 日程、随记、AI 助手和设置常驻。学习、交通班次、旅行手账、财务等功能按需开启。
 
 | 设备 | 下载完整应用 | 使用说明 |
