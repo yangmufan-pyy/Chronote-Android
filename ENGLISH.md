@@ -1,6 +1,11 @@
-# 时笺 · 英语学习 · Beta 5
+# 时笺 · 英语学习 · Beta 6
 
-[下载 1.6.5-beta.5](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.5-beta.5)　[返回正式版说明](README.md)
+[下载 1.6.5-beta.6](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.5-beta.6)　[返回正式版说明](README.md)
+
+## Beta 6 更新
+
+- 电脑、手机和平板优先读取时笺后端的版本清单。读取失败时使用备用清单，再回退到原有渠道。安装包继续由 GitHub Releases 提供。
+- 外刊中长按选择英文后，轻点查词卡片外的空白处收起释义。卡片内的发音、查词和加入词酷操作仍可用。
 
 ## Beta 5 更新
 
