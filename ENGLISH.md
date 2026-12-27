@@ -1,6 +1,12 @@
-# 时笺 · 英语学习 · 1.6.5
+# 时笺 · 英语学习 · 1.6.6
 
-[下载 1.6.5](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.5)　[返回正式版说明](README.md)
+[下载 1.6.6](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.6)　[返回正式版说明](README.md)
+
+## 1.6.6 更新
+
+- 英语学习的「今日」在词酷下方新增 LongHaul Vocab，可直接开始或继续精背。两组独立计数。
+- 默认新词按难度分层随机混排，过滤基础高频词和常见变形。候选充足时每 10 个新词按 3、4、3 分配。同一天换设备可接着学。
+- 升级后旧版未完成的长期精背组不再续学，下次开始时重新抽词。已完成的历史组和普通词酷进度保留。
 
 ## 1.6.5 更新
 
