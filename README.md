@@ -12,7 +12,7 @@
 | Android 手机 | **[下载手机 APK · 1.6.6](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.6/Chronote-1.6.6-phone.apk)** | [白底黑线图标](#install) |
 | Android 平板、兼容 APK 的鸿蒙平板 | **[下载平板 APK · 1.6.6](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.6/Chronote-1.6.6-tablet.apk)** | [白底黑线图标](#install) |
 
-**1.6.6 正式版**　电脑、手机与平板可在「设置 → 数据与更新」检查更新。「今日」新增 LongHaul Vocab，按难度随机混排新词。旧版未完成的精背组将重新抽词。
+**1.6.6 正式版**　电脑、手机与平板可在「设置 → 数据与更新」检查更新。「今日」新增 LongHaul Vocab，按难度随机混排新词。旧版未完成的精背组将重新抽词。外刊按日分配主题与篇幅，月历新增自动周年标注。
 
 **启动动画**　打开时笺，双环沿弧线缩到第一笔的位置，顺势写出 Chronote。完整字样停留约 0.2 秒，中间的 ono 随后收拢成双环，落在首页的应用名称旁。背景和笔色跟随主题。轻触、点击或按键可跳过，在「设置 → 外观 → 高级」可关闭。
 
