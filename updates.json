@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "stable": {
+    "tag": "v1.6.5",
+    "android": {
+      "variants": {
+        "phone": {
+          "version": "1.6.5",
+          "code": 38,
+          "package": "app.chronote.solo",
+          "notes": "1.6.5 正式版 · 英语学习、整组拼写、长短篇精读、参考词典同步、日历特殊日子与新版更新通道。",
+          "bytes": 9999698,
+          "sha": "831a5eeeae0c11b5b7fa783fb94ee3f14a9572b053c01a2ec26b69b2cefafaee"
+        },
+        "tablet": {
+          "version": "1.6.5",
+          "code": 38,
+          "package": "app.chronote.solo",
+          "notes": "1.6.5 正式版 · 英语学习、整组拼写、长短篇精读、参考词典同步、日历特殊日子与新版更新通道。",
+          "bytes": 9999698,
+          "sha": "77e54670050ce90e556421821751e6f79d07cb6c74a4e07227f528daf61f1153"
+        }
+      },
+      "version": "1.6.5",
+      "code": 38,
+      "package": "app.chronote.solo",
+      "notes": "1.6.5 正式版 · 英语学习、整组拼写、长短篇精读、参考词典同步、日历特殊日子与新版更新通道。",
+      "bytes": 9999698,
+      "sha": "4075e431d1457f07cd09abd369ba666188a38fa23a712f5dd771405b2bfef966"
+    },
+    "windows": {
+      "version": "2026.12.27.7",
+      "tag": "v1.6.5",
+      "bytes": 58039352,
+      "sha": "9e04891a82ad37001e44ea0de264ea15b92d6d5a31f4f00d9646602523c4e2f4",
+      "notes": "英语学习 Beta 5 · 参考词典加密分块同步、多来源扇贝错词、LongHaul Vocab 独立精背、外刊主题与难度。",
+      "signature": "tEX6jVIbepoco7kh2QqSiCaPIhOdEIVwOx9KRkKTK+UQKyTTodLoTPNvSElqBNhbFSXaIjPMCTCmom2ind4fJ3sGAY2TEWOlHFC9YPWWNNrLOEmIGmB5qHCLIC0JSYUk8KacKTAvB/XGFuVeDvK8ldQBR5mTtHPoxADb21BxA4Nc24PC8/7CHUUgHnsY3boWxanPRaMsdEuks4Q4JP8HtD0ekeJDlk8V4dtZWJap7ah+dird/eU4uPA/d1wXv2oOvvq32wPkYoz5lAefZHoNYN1zDOu62LI8iJp+G+p6rOAqey1b5Q8GHKz9oyPryKJBSh1TCLtneGnij2Cj0zwIkxmVbQUoGEMutCqjcVPb3oa91+28m9rQQ5G1+tEZyyvFrPiAdFIvF95HONDzFPIO+D542mJZ3zkdvVNDJIpLizI7hCsF6i/2d5IfOV2GqpeiIqNxsPUHXrOeLRbbY6y9bqHE3Fefw57Fy18+5XBc2hT87nJXQyEyH8sooh36TlqD"
+    }
+  },
+  "preview": null
+}
