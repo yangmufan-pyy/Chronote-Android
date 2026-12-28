@@ -37,5 +37,41 @@
       "signature": "IhjDgoSNoHvXtP47FXsNQ/ZirKbi864VwL5H4PEdHaIhwb24FpfWDxWuisqEpwgMlBs8ziq0BG/cn8n/jffDmUVZ7fpX2QNm2b8YDM7kO7efJWFa5Iq44zhzVwFbG44kLppOxtIvnDnCvUx9ZhkkoRVSkVndigmGqdSCBhVUFjYVYDFCYtFcNRfje8Uj4Kdu4H8YKbKKjqgHiHuDbtQFVV7GbZFWzH/f0kQYQzNumcZYXaY/VtybcQKed6+2ZyVs8MdunEjpStzYdOwFoZWA2CGq3Yz3D3Qaz4TgzkGC06vnu0brTrbWZDvAoFUw52BCVLNyzK2eQTaodPVyeMEX3oNF6NoEqKHvzYpJYoheIt2hkZ8I51qVtDX+YrwTAjAjQNIfc1z01HRlliYd/Bh2wbvcK7HJcBw9n8YM6E36cD9UrKaVAUjEd1Bc5d1T+VN6htfU5hTH6JNfizV4Y0FNp+MggxtGu6LhhRTtIeZOnv0xbfn473u9rkZDvM0B//Sx"
     }
   },
-  "preview": null
+  "preview": {
+    "tag": "v1.6.9-beta.1",
+    "android": {
+      "variants": {
+        "tablet": {
+          "version": "1.6.9",
+          "code": 44,
+          "package": "app.chronote.solo",
+          "notes": "平板测试版 Beta 1 · 手写启动、日程与侧栏统一底色，针对兼容模式保留手势条的情况改进渐变。可在「设置 → 外观 → 高级 → 底边融合」用本机截图校色。",
+          "bytes": 10016082,
+          "sha": "d42811a411f08f525e61f3ac1131b4ab6890921361bf886664bdc9869daa73da"
+        },
+        "phone": {
+          "version": "1.6.9",
+          "code": 42,
+          "package": "app.chronote.solo",
+          "notes": "平板专项测试，不向手机提供升级。手机仍按正式版 1.6.7 检查更新。",
+          "bytes": 10016082,
+          "sha": "8ecc85905d79f5165f869a3713b40ea898b3eacf8799d34b591c768e995de682"
+        }
+      },
+      "version": "1.6.9",
+      "code": 44,
+      "package": "app.chronote.solo",
+      "notes": "平板测试版 Beta 1 · 手写启动、日程与侧栏统一底色，针对兼容模式保留手势条的情况改进渐变。可在「设置 → 外观 → 高级 → 底边融合」用本机截图校色。",
+      "bytes": 10016082,
+      "sha": "d42811a411f08f525e61f3ac1131b4ab6890921361bf886664bdc9869daa73da"
+    },
+    "windows": {
+      "version": "2026.12.28.3",
+      "tag": "v1.6.7",
+      "bytes": 58045903,
+      "sha": "b75ffaaa48039387b08ee81c8dc9db200dc6a1975b89314f7bfa8d89d38c36f0",
+      "notes": "启动动画与系统栏衔接优化。错拼逐轮巩固、双语词卡和主题弹窗。",
+      "signature": "IhjDgoSNoHvXtP47FXsNQ/ZirKbi864VwL5H4PEdHaIhwb24FpfWDxWuisqEpwgMlBs8ziq0BG/cn8n/jffDmUVZ7fpX2QNm2b8YDM7kO7efJWFa5Iq44zhzVwFbG44kLppOxtIvnDnCvUx9ZhkkoRVSkVndigmGqdSCBhVUFjYVYDFCYtFcNRfje8Uj4Kdu4H8YKbKKjqgHiHuDbtQFVV7GbZFWzH/f0kQYQzNumcZYXaY/VtybcQKed6+2ZyVs8MdunEjpStzYdOwFoZWA2CGq3Yz3D3Qaz4TgzkGC06vnu0brTrbWZDvAoFUw52BCVLNyzK2eQTaodPVyeMEX3oNF6NoEqKHvzYpJYoheIt2hkZ8I51qVtDX+YrwTAjAjQNIfc1z01HRlliYd/Bh2wbvcK7HJcBw9n8YM6E36cD9UrKaVAUjEd1Bc5d1T+VN6htfU5hTH6JNfizV4Y0FNp+MggxtGu6LhhRTtIeZOnv0xbfn473u9rkZDvM0B//Sx"
+    }
+  }
 }
