@@ -1,77 +1,41 @@
 {
   "schema": 1,
   "stable": {
-    "tag": "v1.6.6",
-    "android": {
-      "variants": {
-        "phone": {
-          "version": "1.6.6",
-          "code": 39,
-          "package": "app.chronote.solo",
-          "notes": "今日新增 LongHaul Vocab。新词按难度分层随机混排，过滤基础词。旧版未完成的精背组重新抽取。外刊按日均衡分配篇幅与主题，点击才生成。月历新增自动周年标注。",
-          "bytes": 10003794,
-          "sha": "3784df440989444bc74ed75b9437d6c407162dde52495f3a944462c5ebc5dadf"
-        },
-        "tablet": {
-          "version": "1.6.6",
-          "code": 39,
-          "package": "app.chronote.solo",
-          "notes": "今日新增 LongHaul Vocab。新词按难度分层随机混排，过滤基础词。旧版未完成的精背组重新抽取。外刊按日均衡分配篇幅与主题，点击才生成。月历新增自动周年标注。",
-          "bytes": 10003794,
-          "sha": "a8fd905d624c7d3114f1e1431e589d9914b3faab1e47e4067a8a85ed1f028a4c"
-        }
-      },
-      "version": "1.6.6",
-      "code": 39,
-      "package": "app.chronote.solo",
-      "notes": "今日新增 LongHaul Vocab。新词按难度分层随机混排，过滤基础词。旧版未完成的精背组重新抽取。外刊按日均衡分配篇幅与主题，点击才生成。月历新增自动周年标注。",
-      "bytes": 10003794,
-      "sha": "312db3c72362125c69e39bddccd35feb78400045a54989222f77993dd80e1b1c"
-    },
-    "windows": {
-      "version": "2026.12.27.8",
-      "tag": "v1.6.6",
-      "bytes": 58041356,
-      "sha": "d4ea183b5467fbd03b837a2a184840fb42c9cd20137e882f83f3d59847a5d4e5",
-      "notes": "今日新增 LongHaul Vocab。新词分层随机混排，过滤基础词，重新抽取旧版未完成的精背组。外刊每日均衡分配主题与篇幅，点击生成。月历自动显示周年。",
-      "signature": "l8GgOb9rJ524qDlrfSVCkKLI1GsiWI+hbY3bFT/cpHGO+a6ufxZFnAzAeVu1OHTHJ7HXEsqZOh7gK1MDxHlrPdOXdI2b40a6KiQm8wd+i9mQFwl16+BGUErpOJPRUZdp+Q7Q6GrVD5TLNZmCi6Dz7V2RK/vPjd7s2hQElL5KVEKD2J1JWHFTakjBjVfIv67vOZZLzRo9hfQ0uF/CsDYpFflkGkvLG286xlEy6H+V9/U9lrECtYSyqmyUcX0/wBwPWnp+RkHVC5+Pz7l06xCjTbAewRUwOiU0eZcmKVHF5KJfmO3fXyYfo08fGTHhPE42JL7ZX2lM999CATPQitbdrY0PcjeFb6Bd6VdZMNOl6g6Lok3OmDkFYjnbOVO2iDkI8xI0jKnEL1IJYJCxGmuDqe6rkYn7si8FGfdYjpLkDDAr3YratEWAWn4KIMObFCHMxfZYs2T/sha+4PgkYwUPfiGiiVyAFUqkuvec+D+PvB0Xqx/3WcTDwXF48G2HyVnj"
-    }
-  },
-  "preview": {
-    "tag": "v1.6.7-beta.1",
+    "tag": "v1.6.7",
     "android": {
       "variants": {
         "phone": {
           "version": "1.6.7",
-          "code": 41,
+          "code": 42,
           "package": "app.chronote.solo",
-          "notes": "Beta 1 · 错拼自动逐轮巩固，词酷与精背双语词卡，统一时间、日期与选项弹窗。",
+          "notes": "优化启动动画与系统栏衔接，新增错拼逐轮巩固、双语词卡与主题选择弹窗。",
           "bytes": 10007890,
-          "sha": "abb3e8d91be500043fa874aa2ce6edc45d3d61fc0088792448fc2ee1654cfc12"
+          "sha": "e70fa9bec089582182a756620577bf0cc1dfcaedf475bef0ca6f37e95d0edf7e"
         },
         "tablet": {
           "version": "1.6.7",
-          "code": 41,
+          "code": 42,
           "package": "app.chronote.solo",
-          "notes": "Beta 1 · 错拼自动逐轮巩固，词酷与精背双语词卡，统一时间、日期与选项弹窗。",
+          "notes": "优化启动动画与系统栏衔接，新增错拼逐轮巩固、双语词卡与主题选择弹窗。",
           "bytes": 10007890,
-          "sha": "688f5056f8cd2fb89f2b6ef0e286a3d7b9ffba2a799dd51033375c25dc4c1b09"
+          "sha": "42da13d885265847c8a46def828b8f3133241a39cc0a225f17ae7830ec4d8acf"
         }
       },
       "version": "1.6.7",
-      "code": 41,
+      "code": 42,
       "package": "app.chronote.solo",
-      "notes": "Beta 1 · 错拼自动逐轮巩固，词酷与精背双语词卡，统一时间、日期与选项弹窗。",
+      "notes": "优化启动动画与系统栏衔接，新增错拼逐轮巩固、双语词卡与主题选择弹窗。",
       "bytes": 10007890,
-      "sha": "4faf0aee3d22fc2a7553636902aa4a87b90a6fbff438120d203134a20469c58e"
+      "sha": "9ac8ccae74025069ec60c02c226e9b912b1ae0a42b5d0fdedc0c05a0abe4cffa"
     },
     "windows": {
-      "version": "2026.12.28.2",
-      "tag": "v1.6.7-beta.1",
-      "bytes": 58046142,
-      "sha": "5bc466c8605ee1dc5b1201bd9c7d74e779ec45e4c79264155d50da05504dcb59",
-      "notes": "Beta 1 · 错拼词自动进入下一轮，拼写后展示双语巩固卡。词酷与 LongHaul Vocab 共享参考释义，统一选项、时间与日期弹窗。",
-      "signature": "pvp8Uxw9LkqlGQwVH/OBWy4ikerN5g7xkcTbq8MswgmBUqvlBCvvwYl18lNk0FiADVvB5JGoSa3hM2H9X+SnuAjNRb9z5cKUMsI7ZtcESmdbOzkXfRjj05g6wPOI4eKZiQPW+ldqpAuzTzTi7yKUjSyBZFWevjn+Rc+IsMZtBSLglknxviIZ0ZYZtf2LAGUmeWilcBegi6PYg2jI1xXXdk5pAgMIR6Dhm6icUFB1Q+HzUpSkABADhyk6k6KhMQLWZ1XlC5nqNdNDodLlf1iCQI2wbrZadk9ng5N1Mh3MGIrcN5krvOqNRn0iink2o/gchPaVIHzmyyNhdMch8M5KQ/e49dYiWWy/dQYdY4czsVqAphM6nGMrEpJgmBorYs/y8DJ/+hw/p2gjDQj9FKTc0vN/eDEzGdKjHkOHtv1uJT4n5DOc4xi/muuSXjJ2djl5SiZkLkieN09Elpt2og3yimRNkHQiQVQf/Qex7cs3YEfa2QaXeOXdyiQDwAtAeHKR"
+      "version": "2026.12.28.3",
+      "tag": "v1.6.7",
+      "bytes": 58045903,
+      "sha": "b75ffaaa48039387b08ee81c8dc9db200dc6a1975b89314f7bfa8d89d38c36f0",
+      "notes": "启动动画与系统栏衔接优化。错拼逐轮巩固、双语词卡和主题弹窗。",
+      "signature": "IhjDgoSNoHvXtP47FXsNQ/ZirKbi864VwL5H4PEdHaIhwb24FpfWDxWuisqEpwgMlBs8ziq0BG/cn8n/jffDmUVZ7fpX2QNm2b8YDM7kO7efJWFa5Iq44zhzVwFbG44kLppOxtIvnDnCvUx9ZhkkoRVSkVndigmGqdSCBhVUFjYVYDFCYtFcNRfje8Uj4Kdu4H8YKbKKjqgHiHuDbtQFVV7GbZFWzH/f0kQYQzNumcZYXaY/VtybcQKed6+2ZyVs8MdunEjpStzYdOwFoZWA2CGq3Yz3D3Qaz4TgzkGC06vnu0brTrbWZDvAoFUw52BCVLNyzK2eQTaodPVyeMEX3oNF6NoEqKHvzYpJYoheIt2hkZ8I51qVtDX+YrwTAjAjQNIfc1z01HRlliYd/Bh2wbvcK7HJcBw9n8YM6E36cD9UrKaVAUjEd1Bc5d1T+VN6htfU5hTH6JNfizV4Y0FNp+MggxtGu6LhhRTtIeZOnv0xbfn473u9rkZDvM0B//Sx"
     }
-  }
+  },
+  "preview": null
 }
