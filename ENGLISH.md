@@ -1,6 +1,11 @@
-# 时笺 · 英语学习 · 1.6.6
+# 时笺 · 英语学习 · 1.6.7
 
-[下载 1.6.6](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.6)　[返回正式版说明](README.md)
+[下载 1.6.7](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.7)　[返回正式版说明](README.md)
+
+## 1.6.7 更新
+
+- 词酷和 LongHaul Vocab 拼错的词自动进入下一轮，拼对后完成。提交后查看巩固词卡，按已有词典补充中英释义。
+- 词书、学习目标、拼写设置及时间、日期选择弹窗跟随主题。
 
 ## 1.6.6 更新
 

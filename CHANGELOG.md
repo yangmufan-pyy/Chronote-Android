@@ -1,5 +1,11 @@
 # 时笺 · 版本记录
 
+## [时笺 1.6.7](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.7)
+
+- 手机和平板的启动背景延伸到透明系统栏下方，保留内容安全区。旧系统使用主题渐变过渡。
+- 词酷和 LongHaul Vocab 拼错的词自动进入下一轮，拼对后完成。提交后查看巩固词卡，按已有词典补充中英释义。
+- 词书、学习目标、拼写设置及时间、日期选择弹窗跟随主题。
+
 ## [时笺 1.6.6](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.6)
 
 - 英语学习的「今日」在词酷下方新增 LongHaul Vocab，可直接开始或继续精背。两组独立计数。
