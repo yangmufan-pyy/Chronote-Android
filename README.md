@@ -10,9 +10,9 @@
 | --- | --- | --- |
 | Windows 电脑 · x64 | **[下载 EXE · 1.6.7](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.7/Chronote-Windows-x64-2026.12.28.3.exe)** | [运行、升级与数据目录](#windows) |
 | Android 手机 | **[下载手机 APK · 1.6.7](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.7/Chronote-1.6.7-phone.apk)** | [白底黑线图标](#install) |
-| Android 平板、兼容 APK 的鸿蒙平板 | **[下载平板 APK · 1.6.8](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.8/Chronote-1.6.8-tablet.apk)** | [白底黑线图标](#install) |
+| Android 平板、兼容 APK 的鸿蒙平板 | **[下载平板 APK · 1.6.9](https://github.com/yangmufan-pyy/Chronote-Android/releases/download/v1.6.9/Chronote-1.6.9-tablet.apk)** | [白底黑线图标](#install) |
 
-**1.6.8 平板专项更新**　优化启动动画和日程底部的背景衔接。全屏手势导航下可从底边上滑唤出系统栏。开关位于「设置 → 外观 → 高级 → 沉浸式底栏」。手机和 Windows 保持 1.6.7。
+**1.6.9 平板专项更新**　优化启动和日程底边衔接，支持「设置 → 外观 → 高级 → 底边融合」截图校色。手机和 Windows 保持 1.6.7。
 
 **启动动画**　打开时笺，双环沿弧线缩到第一笔的位置，顺势写出 Chronote。完整字样停留约 0.2 秒，中间的 ono 随后收拢成双环，落在首页的应用名称旁。背景和笔色跟随主题。轻触、点击或按键可跳过，在「设置 → 外观 → 高级」可关闭。
 
@@ -143,7 +143,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.28.3
 
 <img src="images/update.png" width="305" alt="时笺软件更新卡片，当前版本、上次检查、接收测试版和新版本提醒两个开关">
 
-- **平板升级到 1.6.8**　打开「设置 → 数据与更新 → 检查更新」，按提示下载并确认安装。旧版可使用通用包，已分包的版本继续接收对应设备的更新。
+- **平板升级到 1.6.9**　打开「设置 → 数据与更新 → 检查更新」，按提示下载并确认安装。旧版可使用通用包，已分包的版本继续接收对应设备的更新。
 - **从 0.5.17 起**　进入「设置 → 数据与更新 → 软件更新」，点「检查更新」。有新版时点「下载并安装」。下载在应用内完成，可看到实际进度。首次若系统要求允许时笺安装应用，授权后返回时笺，在系统窗口确认「更新」。无需挑选保存目录。取消安装后可在同一处重试。
 - **版本号**　末位从 0 到 10，1.6.10 的下一版为 1.7.0。单端修复时其他设备保留原版本。Windows 安装包仍用日期构建号，1.6.7 对应 2026.12.28.3。
 - **接收测试版**　默认关闭。电脑、手机和平板分别设置。开启后会同时检查 GitHub 最近发布中的预发布版本。关闭后只检查正式版，已安装的测试版不会降级，等到有更高版本再更新。
@@ -158,7 +158,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-Windows-x64-2026.12.28.3
 在下载目录打开 PowerShell，运行以下命令。核对其他版本时替换文件名。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-1.6.8-tablet.apk"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Chronote-1.6.9-tablet.apk"
 ```
 
 将输出中的 Hash 与同一发布页的 `SHA256SUMS.txt` 中 APK 对应的一行比较。若不同，请重新下载。
