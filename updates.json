@@ -37,5 +37,41 @@
       "signature": "l8GgOb9rJ524qDlrfSVCkKLI1GsiWI+hbY3bFT/cpHGO+a6ufxZFnAzAeVu1OHTHJ7HXEsqZOh7gK1MDxHlrPdOXdI2b40a6KiQm8wd+i9mQFwl16+BGUErpOJPRUZdp+Q7Q6GrVD5TLNZmCi6Dz7V2RK/vPjd7s2hQElL5KVEKD2J1JWHFTakjBjVfIv67vOZZLzRo9hfQ0uF/CsDYpFflkGkvLG286xlEy6H+V9/U9lrECtYSyqmyUcX0/wBwPWnp+RkHVC5+Pz7l06xCjTbAewRUwOiU0eZcmKVHF5KJfmO3fXyYfo08fGTHhPE42JL7ZX2lM999CATPQitbdrY0PcjeFb6Bd6VdZMNOl6g6Lok3OmDkFYjnbOVO2iDkI8xI0jKnEL1IJYJCxGmuDqe6rkYn7si8FGfdYjpLkDDAr3YratEWAWn4KIMObFCHMxfZYs2T/sha+4PgkYwUPfiGiiVyAFUqkuvec+D+PvB0Xqx/3WcTDwXF48G2HyVnj"
     }
   },
-  "preview": null
+  "preview": {
+    "tag": "v1.6.7-beta.1",
+    "android": {
+      "variants": {
+        "phone": {
+          "version": "1.6.7",
+          "code": 41,
+          "package": "app.chronote.solo",
+          "notes": "Beta 1 · 错拼自动逐轮巩固，词酷与精背双语词卡，统一时间、日期与选项弹窗。",
+          "bytes": 10007890,
+          "sha": "abb3e8d91be500043fa874aa2ce6edc45d3d61fc0088792448fc2ee1654cfc12"
+        },
+        "tablet": {
+          "version": "1.6.7",
+          "code": 41,
+          "package": "app.chronote.solo",
+          "notes": "Beta 1 · 错拼自动逐轮巩固，词酷与精背双语词卡，统一时间、日期与选项弹窗。",
+          "bytes": 10007890,
+          "sha": "688f5056f8cd2fb89f2b6ef0e286a3d7b9ffba2a799dd51033375c25dc4c1b09"
+        }
+      },
+      "version": "1.6.7",
+      "code": 41,
+      "package": "app.chronote.solo",
+      "notes": "Beta 1 · 错拼自动逐轮巩固，词酷与精背双语词卡，统一时间、日期与选项弹窗。",
+      "bytes": 10007890,
+      "sha": "4faf0aee3d22fc2a7553636902aa4a87b90a6fbff438120d203134a20469c58e"
+    },
+    "windows": {
+      "version": "2026.12.28.2",
+      "tag": "v1.6.7-beta.1",
+      "bytes": 58046142,
+      "sha": "5bc466c8605ee1dc5b1201bd9c7d74e779ec45e4c79264155d50da05504dcb59",
+      "notes": "Beta 1 · 错拼词自动进入下一轮，拼写后展示双语巩固卡。词酷与 LongHaul Vocab 共享参考释义，统一选项、时间与日期弹窗。",
+      "signature": "pvp8Uxw9LkqlGQwVH/OBWy4ikerN5g7xkcTbq8MswgmBUqvlBCvvwYl18lNk0FiADVvB5JGoSa3hM2H9X+SnuAjNRb9z5cKUMsI7ZtcESmdbOzkXfRjj05g6wPOI4eKZiQPW+ldqpAuzTzTi7yKUjSyBZFWevjn+Rc+IsMZtBSLglknxviIZ0ZYZtf2LAGUmeWilcBegi6PYg2jI1xXXdk5pAgMIR6Dhm6icUFB1Q+HzUpSkABADhyk6k6KhMQLWZ1XlC5nqNdNDodLlf1iCQI2wbrZadk9ng5N1Mh3MGIrcN5krvOqNRn0iink2o/gchPaVIHzmyyNhdMch8M5KQ/e49dYiWWy/dQYdY4czsVqAphM6nGMrEpJgmBorYs/y8DJ/+hw/p2gjDQj9FKTc0vN/eDEzGdKjHkOHtv1uJT4n5DOc4xi/muuSXjJ2djl5SiZkLkieN09Elpt2og3yimRNkHQiQVQf/Qex7cs3YEfa2QaXeOXdyiQDwAtAeHKR"
+    }
+  }
 }
