@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "stable": {
-    "tag": "v1.6.7",
+    "tag": "v1.6.8",
     "android": {
       "variants": {
         "phone": {
@@ -13,20 +13,20 @@
           "sha": "e70fa9bec089582182a756620577bf0cc1dfcaedf475bef0ca6f37e95d0edf7e"
         },
         "tablet": {
-          "version": "1.6.7",
-          "code": 42,
+          "version": "1.6.8",
+          "code": 43,
           "package": "app.chronote.solo",
-          "notes": "优化启动动画与系统栏衔接，新增错拼逐轮巩固、双语词卡与主题选择弹窗。",
-          "bytes": 10007890,
-          "sha": "42da13d885265847c8a46def828b8f3133241a39cc0a225f17ae7830ec4d8acf"
+          "notes": "平板底部显示优化。启动与日程共用连续背景，修正手势区被当作键盘留白的问题。支持在外观里切换沉浸式底栏。",
+          "bytes": 10016082,
+          "sha": "06fcc018fd1786ef6326f1e690455b1cbb6fc35bd8d00b1383dae3f6e839fdec"
         }
       },
-      "version": "1.6.7",
-      "code": 42,
+      "version": "1.6.8",
+      "code": 43,
       "package": "app.chronote.solo",
-      "notes": "优化启动动画与系统栏衔接，新增错拼逐轮巩固、双语词卡与主题选择弹窗。",
-      "bytes": 10007890,
-      "sha": "9ac8ccae74025069ec60c02c226e9b912b1ae0a42b5d0fdedc0c05a0abe4cffa"
+      "notes": "平板底部显示优化。启动与日程共用连续背景，修正手势区被当作键盘留白的问题。支持在外观里切换沉浸式底栏。",
+      "bytes": 10016082,
+      "sha": "50f9f5d6b7d7c1de0b1e8c0fda1ebcb1f347ca0fa76ef93e82516dea75f2f9cd"
     },
     "windows": {
       "version": "2026.12.28.3",
