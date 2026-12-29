@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "stable": {
-    "tag": "v1.7.2",
+    "tag": "v1.7.3",
     "android": {
       "variants": {
         "phone": {
-          "version": "1.7.2",
-          "code": 49,
+          "version": "1.7.3",
+          "code": 50,
           "package": "app.chronote.solo",
-          "notes": "词酷和 LongHaul Vocab 可分别设置关闭拼写、学完后询问或自动开始。升级沿用原选择，保留两组学习和拼写记录。",
+          "notes": "词酷和 LongHaul Vocab 独立打卡。在「英语学习 → 概况」点选学习组，按日期查看新学、复习和首轮拼写正确率。",
           "bytes": 10020178,
-          "sha": "af3d15e8ef7fac33f6f0f204bb20134d9ee341265ec188cc6a13fea1bbee11b9"
+          "sha": "37e0f2702c2ab7a1b09985d2956506cdf1c6a173f672b4a6d2938263834c1001"
         },
         "tablet": {
-          "version": "1.7.2",
-          "code": 49,
+          "version": "1.7.3",
+          "code": 50,
           "package": "app.chronote.solo",
-          "notes": "词酷和 LongHaul Vocab 可分别设置关闭拼写、学完后询问或自动开始。升级沿用原选择，保留两组学习和拼写记录。",
+          "notes": "词酷和 LongHaul Vocab 独立打卡。在「英语学习 → 概况」点选学习组，按日期查看新学、复习和首轮拼写正确率。",
           "bytes": 10020178,
-          "sha": "771e54e82d0c5d0e240748c727cd1b2c1ed488a24441e879042c0de9ccfa8303"
+          "sha": "e32e12d8caffde5e97b54dd2f2c344e2375c19ba7f9e6526cce420616cb5da4e"
         }
       },
-      "version": "1.7.2",
-      "code": 49,
+      "version": "1.7.3",
+      "code": 50,
       "package": "app.chronote.solo",
-      "notes": "词酷和 LongHaul Vocab 可分别设置关闭拼写、学完后询问或自动开始。升级沿用原选择，保留两组学习和拼写记录。",
+      "notes": "词酷和 LongHaul Vocab 独立打卡。在「英语学习 → 概况」点选学习组，按日期查看新学、复习和首轮拼写正确率。",
       "bytes": 10020178,
-      "sha": "dedf1e614d15e08a6d1c43b2735c4394222ba5b1f00428df1808ea51a9869343"
+      "sha": "2573d112cbd561e69283adf30ba373622edbf7a2ba9b8a7e01079a69bf524734"
     },
     "windows": {
-      "version": "2026.12.29.4",
-      "tag": "v1.7.2",
-      "bytes": 58049276,
-      "sha": "febcd593481ad0b8b2e02976a298119b6e0cf0cd0f2205cbcc5261d120c967a4",
-      "notes": "词酷和 LongHaul Vocab 可分别设置是否拼写和自动开始。",
-      "signature": "U1nIpRqCFo3K3R/QlA+LXvIaYzyvwhGxC+QZdPPWQVkoYwBtKw/NbmgMoF6mbZcXH4eeZud4yEZL4p+wPqMcQnFncYjVUJjFK75/8hr8tYDqgREhGNzbHKg4rJk+AL6ziWFlOI00ktM3Cc8bOWKUA5NvKlAbpruliLqDXUq8Q3z5db3DHAhmtWlLJGvR2EFCDTfiJCDkfSCHzeHqIRExqGPvssv+6/sjsaY55WI5d2dAnwsx5h0tIh6iIilM/VvddlAeyAMC35KQMz9wRZVA79IFFn6TR1Hhv81VatGN2LvTRZfpv5fuzQ4Sq4Wmo4J69t5wH/Q4pO4ZPxd1zFEyS+kvkUcSs2SM9sqP39rb4BGsgwEQhqw/dXxghCpXUnOdPBgrEVnbfsEKUopnzsA1AVUiXqfj5o2JJ2ryNGhrf+NkROaJjkzjetMHZLQijploYL0gzV3qpLYAGn8ueQFJhz3kdDeXfVRpYUEOavPt7piSeOP3rNwJD8plsGKLe3ZQ"
+      "version": "2026.12.30.1",
+      "tag": "v1.7.3",
+      "bytes": 58050169,
+      "sha": "f63d6b12fad402c738ee61139fffe4fdee4a662fa6cb83f193ddcee48b266bdf",
+      "notes": "独立打卡，按日期查看两组新学、复习及首轮拼写正确率。",
+      "signature": "dSfGXO85lZFjIPQwEmKLGA7LsrTEKi5EmPHmSl3lAYfMbBIQwNRxg2DK+nzWmCDZwKa8Ij7O1ZUPNkjraNlCBkDKJfxuKH2vl4n3weqjR3sdLmuEv8WHCtOsmAqcCUgSoUVTET4IJs+EnH0JGMLwPiOEmgJ9v/4UZdqalp8CzParT4B5q9WSf2gTPP7cu1DtsZ7b9F0bWg5Jw09L7MF1/AhSbDuEGZVpJvtyn4RBjm15VnfxfByHOlMgHsCi82Qy6Jy/T/q2ldUfK3FPlO4inYCE6i5l2lAxKsg46KZzYMARqw//GsD+vKbQLgShyaZGrYipp5GBe10oQwVGkHetwnsFX7iIo5qz099HUNUuZK8S6fpIiGRumIlcquUhGBshFLJjLMkWk1Ru3/nkFyXEm8Ssh94uZCNHDANywVJEXDzORVqat3qOPqA7fEUWSM9UTvTr1p24U7bR6IVL/Pb87JzP+DMuEg9/72eYDeG+vhgd2gfsc12DouuxA4Qz9svH"
     }
   },
   "preview": null
