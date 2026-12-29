@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "stable": {
-    "tag": "v1.7.1",
+    "tag": "v1.7.2",
     "android": {
       "variants": {
         "phone": {
-          "version": "1.7.1",
-          "code": 48,
+          "version": "1.7.2",
+          "code": 49,
           "package": "app.chronote.solo",
-          "notes": "在词酷的背词计划中预设整组拼写，支持关闭、学完后询问或自动开始。保留回车与空格快捷键。",
+          "notes": "词酷和 LongHaul Vocab 可分别设置关闭拼写、学完后询问或自动开始。升级沿用原选择，保留两组学习和拼写记录。",
           "bytes": 10020178,
-          "sha": "7621c54e132a24528ad56cfc047bf0604ae4fa3288bd44f8500b18c91d27fcf2"
+          "sha": "af3d15e8ef7fac33f6f0f204bb20134d9ee341265ec188cc6a13fea1bbee11b9"
         },
         "tablet": {
-          "version": "1.7.1",
-          "code": 48,
+          "version": "1.7.2",
+          "code": 49,
           "package": "app.chronote.solo",
-          "notes": "在词酷的背词计划中预设整组拼写，支持关闭、学完后询问或自动开始。保留回车与空格快捷键。",
+          "notes": "词酷和 LongHaul Vocab 可分别设置关闭拼写、学完后询问或自动开始。升级沿用原选择，保留两组学习和拼写记录。",
           "bytes": 10020178,
-          "sha": "fb89595fe77c49542b5bc1f82a99a0a619afc32b1caa984ce1826a0d24b390e1"
+          "sha": "771e54e82d0c5d0e240748c727cd1b2c1ed488a24441e879042c0de9ccfa8303"
         }
       },
-      "version": "1.7.1",
-      "code": 48,
+      "version": "1.7.2",
+      "code": 49,
       "package": "app.chronote.solo",
-      "notes": "在词酷的背词计划中预设整组拼写，支持关闭、学完后询问或自动开始。保留回车与空格快捷键。",
+      "notes": "词酷和 LongHaul Vocab 可分别设置关闭拼写、学完后询问或自动开始。升级沿用原选择，保留两组学习和拼写记录。",
       "bytes": 10020178,
-      "sha": "e03b607c6f64431369394950244022b05873d5c59d04a3a6b97d864035bd451d"
+      "sha": "dedf1e614d15e08a6d1c43b2735c4394222ba5b1f00428df1808ea51a9869343"
     },
     "windows": {
-      "version": "2026.12.29.3",
-      "tag": "v1.7.1",
-      "bytes": 58047833,
-      "sha": "cc87b4c7fa95ff5da2ffd72adfe9738066d3809af873894db0525b741d6c32f6",
-      "notes": "词酷与学习设置共用拼写预设，支持关闭、学完后询问或自动开始。",
-      "signature": "RBecMjiPDtxF0eFvYhfdOLT3emV6YuhRSDO17K9zsh7NDt3NKtrpIvGR1Ge7byf18HghhyEzttjizVa2O5ckXjXtdAEFkNqFCM7x/Yivy6Z3BlCcWiX7Hq2zt45JV3w58Y/6FRJwNgAL8egEBT5lroiSwEV6X3TRtVtUJ4ikk1JbQScTic9Q8r6IEL8zjD9+DkNVbwLysrlwrKQ3mXRodGM5KJ3v9yaO4ywY/zmtwqi+0cuFIwMWaweuBzzbzuXL+sJ3np9ShAzOw6eM5FwAG0HVIqrLIaBLFk6UPxwExaQFsDUngcf2ChvmWAeqja2oQuMVWx20NBnivwNW92YScX+Qjp3jK1+4GP78wPh3cV1naFviszyy1Vsxae6qC5NX04VL/vkb9nYRz90ASCJHI+YdPsBTyPaEp14W9VjvYe5VKRP6lO5qdBHLOvMCUZoEctpYeeOX67j9WjjiYf2NbMyPnaHnzPSwAUuqepgF855IHRU73t+l2/P35paTqEGE"
+      "version": "2026.12.29.4",
+      "tag": "v1.7.2",
+      "bytes": 58049276,
+      "sha": "febcd593481ad0b8b2e02976a298119b6e0cf0cd0f2205cbcc5261d120c967a4",
+      "notes": "词酷和 LongHaul Vocab 可分别设置是否拼写和自动开始。",
+      "signature": "U1nIpRqCFo3K3R/QlA+LXvIaYzyvwhGxC+QZdPPWQVkoYwBtKw/NbmgMoF6mbZcXH4eeZud4yEZL4p+wPqMcQnFncYjVUJjFK75/8hr8tYDqgREhGNzbHKg4rJk+AL6ziWFlOI00ktM3Cc8bOWKUA5NvKlAbpruliLqDXUq8Q3z5db3DHAhmtWlLJGvR2EFCDTfiJCDkfSCHzeHqIRExqGPvssv+6/sjsaY55WI5d2dAnwsx5h0tIh6iIilM/VvddlAeyAMC35KQMz9wRZVA79IFFn6TR1Hhv81VatGN2LvTRZfpv5fuzQ4Sq4Wmo4J69t5wH/Q4pO4ZPxd1zFEyS+kvkUcSs2SM9sqP39rb4BGsgwEQhqw/dXxghCpXUnOdPBgrEVnbfsEKUopnzsA1AVUiXqfj5o2JJ2ryNGhrf+NkROaJjkzjetMHZLQijploYL0gzV3qpLYAGn8ueQFJhz3kdDeXfVRpYUEOavPt7piSeOP3rNwJD8plsGKLe3ZQ"
     }
   },
   "preview": null
