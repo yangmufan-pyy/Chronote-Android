@@ -1,6 +1,10 @@
-# 时笺 · 英语学习 · 1.7.1
+# 时笺 · 英语学习 · 1.7.2
 
-[下载 1.7.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.1)　[返回正式版说明](README.md)
+[下载 1.7.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.2)　[返回正式版说明](README.md)
+
+## 1.7.2 更新
+
+词酷和 LongHaul Vocab 可分别设置关闭拼写、学完后询问或自动开始。升级沿用原选择，保留两组学习和拼写记录。 在「英语学习 → 词酷 → 背词计划」或「学习设置」中分别选择并保存。
 
 ## 1.7.1 更新
 

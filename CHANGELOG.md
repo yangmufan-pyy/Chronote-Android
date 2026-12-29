@@ -1,5 +1,9 @@
 # 时笺 · 版本记录
 
+## [时笺 1.7.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.2)
+
+词酷和 LongHaul Vocab 可分别设置关闭拼写、学完后询问或自动开始。升级沿用原选择，保留两组学习和拼写记录。 在「英语学习 → 词酷 → 背词计划」或「学习设置」中分别选择并保存。
+
 ## [时笺 1.7.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.1)
 
 在「英语学习 → 词酷 → 背词计划」中预设整组拼写，选择关闭、学完后询问或学完自动开始。保存后两组共用，和「学习设置」同步。自动开始后仍可跳过，打卡不受影响。
