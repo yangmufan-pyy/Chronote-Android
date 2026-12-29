@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "stable": {
-    "tag": "v1.6.9",
+    "tag": "v1.6.10",
     "android": {
       "variants": {
         "phone": {
-          "version": "1.6.7",
-          "code": 42,
+          "version": "1.6.10",
+          "code": 46,
           "package": "app.chronote.solo",
-          "notes": "优化启动动画与系统栏衔接，新增错拼逐轮巩固、双语词卡与主题选择弹窗。",
-          "bytes": 10007890,
-          "sha": "e70fa9bec089582182a756620577bf0cc1dfcaedf475bef0ca6f37e95d0edf7e"
+          "notes": "词酷与 LongHaul Vocab 在「今日」直接学，支持独立配额、自动打卡与双组柱状图。优化翻卡居中和拼写对错提示。",
+          "bytes": 10020178,
+          "sha": "71d77587601ecd802b9bfd92ed4cdfcfed442f2da9ff57d54f818360e9e79251"
         },
         "tablet": {
-          "version": "1.6.9",
-          "code": 45,
+          "version": "1.6.10",
+          "code": 46,
           "package": "app.chronote.solo",
-          "notes": "平板正式版 · 手写启动、日程与侧栏统一底色，针对兼容模式保留手势条的情况改进渐变。可在「设置 → 外观 → 高级 → 底边融合」用本机截图校色。",
-          "bytes": 10016082,
-          "sha": "e3604eb7579b05da103852ff7ab6f3ecbc9fdd04fc6f752b2eea6e23c8a1ecbb"
+          "notes": "词酷与 LongHaul Vocab 在「今日」直接学，支持独立配额、自动打卡与双组柱状图。优化翻卡居中和拼写对错提示。",
+          "bytes": 10020178,
+          "sha": "29f0fe5e154839a2f286a908cd57c3cc58bef9131b63be1aa5d7768bf0b09e4e"
         }
       },
-      "version": "1.6.8",
-      "code": 43,
+      "version": "1.6.10",
+      "code": 46,
       "package": "app.chronote.solo",
-      "notes": "平板底部显示优化。启动与日程共用连续背景，修正手势区被当作键盘留白的问题。支持在外观里切换沉浸式底栏。",
-      "bytes": 10016082,
-      "sha": "50f9f5d6b7d7c1de0b1e8c0fda1ebcb1f347ca0fa76ef93e82516dea75f2f9cd"
+      "notes": "词酷与 LongHaul Vocab 在「今日」直接学，支持独立配额、自动打卡与双组柱状图。优化翻卡居中和拼写对错提示。",
+      "bytes": 10020178,
+      "sha": "b6f8eb24b859fb7d16426e5dbc09389bad5ced8942142754350e0242db09b4f0"
     },
     "windows": {
-      "version": "2026.12.28.3",
-      "tag": "v1.6.7",
-      "bytes": 58045903,
-      "sha": "b75ffaaa48039387b08ee81c8dc9db200dc6a1975b89314f7bfa8d89d38c36f0",
-      "notes": "启动动画与系统栏衔接优化。错拼逐轮巩固、双语词卡和主题弹窗。",
-      "signature": "IhjDgoSNoHvXtP47FXsNQ/ZirKbi864VwL5H4PEdHaIhwb24FpfWDxWuisqEpwgMlBs8ziq0BG/cn8n/jffDmUVZ7fpX2QNm2b8YDM7kO7efJWFa5Iq44zhzVwFbG44kLppOxtIvnDnCvUx9ZhkkoRVSkVndigmGqdSCBhVUFjYVYDFCYtFcNRfje8Uj4Kdu4H8YKbKKjqgHiHuDbtQFVV7GbZFWzH/f0kQYQzNumcZYXaY/VtybcQKed6+2ZyVs8MdunEjpStzYdOwFoZWA2CGq3Yz3D3Qaz4TgzkGC06vnu0brTrbWZDvAoFUw52BCVLNyzK2eQTaodPVyeMEX3oNF6NoEqKHvzYpJYoheIt2hkZ8I51qVtDX+YrwTAjAjQNIfc1z01HRlliYd/Bh2wbvcK7HJcBw9n8YM6E36cD9UrKaVAUjEd1Bc5d1T+VN6htfU5hTH6JNfizV4Y0FNp+MggxtGu6LhhRTtIeZOnv0xbfn473u9rkZDvM0B//Sx"
+      "version": "2026.12.29.1",
+      "tag": "v1.6.10",
+      "bytes": 58047303,
+      "sha": "c20e45ac084fdd61be4256f4e95124bad51303a775f523545ad44f19534267b7",
+      "notes": "今日直接背词，支持独立新旧词计划、完成自动打卡、双组统计、居中词卡和拼写对错提示。",
+      "signature": "YOslVK0E9lbdXTi1Ch3u2zfeQwm98mOGVETc2z6XYJvoyZI7uSidfnG+SfImxEybd5pV9mF2e3QjMsAE+l4WQREpcTtqi7PJSVsM+SMAeYmVQbhpcQaVMAvxj2WaQhU7mgHJstKdD5GadxN/5BmI4N+oCXRGyUt4ufpQBfT6lQtcIxqXRIlE88u9uK5bKqgvsy1p4qGuBbXbgWT78riDDcBQSHP23ide8XSA3TKd0hnrud/21w5CIsERCCNz5VYnwJKV+DQJEPJYQ2nUucO+yw/3kQcq8wqQOhMxHdKw13Do+oXCXzmonuIrRUirKge2gHYZ+Ycjg6LLBObAbf1eJugEPnUghPzB+P83gP4rvY2BvTNF5nEAbAiDgJ6fYsDxHjxMA51VY+8Pl90LnjCyYIORSDNLD2gFyPzWZxFiIhz9EAcw085E6jFCWTl8hJD7L3wP/3QwknZ6DBPPu8pblajVZQU0IQH6HYAMxgslUaokVjrrsYVUhZBWLmx4fAN2"
     }
   },
   "preview": null
