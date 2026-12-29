@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "stable": {
-    "tag": "v1.6.10",
+    "tag": "v1.7.0",
     "android": {
       "variants": {
         "phone": {
-          "version": "1.6.10",
-          "code": 46,
+          "version": "1.7.0",
+          "code": 47,
           "package": "app.chronote.solo",
-          "notes": "词酷与 LongHaul Vocab 在「今日」直接学，支持独立配额、自动打卡与双组柱状图。优化翻卡居中和拼写对错提示。",
+          "notes": "词酷和 LongHaul Vocab 拼写支持回车提交、空格标记不会。查看结果后再按一次进入下一词，短语用 Shift + 空格分词。",
           "bytes": 10020178,
-          "sha": "71d77587601ecd802b9bfd92ed4cdfcfed442f2da9ff57d54f818360e9e79251"
+          "sha": "68941dc5d65cf550c884f0af83ad129ea984826cf4580c2ff8e9ce959d23bc42"
         },
         "tablet": {
-          "version": "1.6.10",
-          "code": 46,
+          "version": "1.7.0",
+          "code": 47,
           "package": "app.chronote.solo",
-          "notes": "词酷与 LongHaul Vocab 在「今日」直接学，支持独立配额、自动打卡与双组柱状图。优化翻卡居中和拼写对错提示。",
+          "notes": "词酷和 LongHaul Vocab 拼写支持回车提交、空格标记不会。查看结果后再按一次进入下一词，短语用 Shift + 空格分词。",
           "bytes": 10020178,
-          "sha": "29f0fe5e154839a2f286a908cd57c3cc58bef9131b63be1aa5d7768bf0b09e4e"
+          "sha": "c9d923c631931bddfe7fc321efdf4ad80e0a77d981648dc304edcb6e62ab29bb"
         }
       },
-      "version": "1.6.10",
-      "code": 46,
+      "version": "1.7.0",
+      "code": 47,
       "package": "app.chronote.solo",
-      "notes": "词酷与 LongHaul Vocab 在「今日」直接学，支持独立配额、自动打卡与双组柱状图。优化翻卡居中和拼写对错提示。",
+      "notes": "词酷和 LongHaul Vocab 拼写支持回车提交、空格标记不会。查看结果后再按一次进入下一词，短语用 Shift + 空格分词。",
       "bytes": 10020178,
-      "sha": "b6f8eb24b859fb7d16426e5dbc09389bad5ced8942142754350e0242db09b4f0"
+      "sha": "bda64228f40d77e29ac71ab6811074ae09b446c7b83561be1074d39e12b898f6"
     },
     "windows": {
-      "version": "2026.12.29.1",
-      "tag": "v1.6.10",
-      "bytes": 58047303,
-      "sha": "c20e45ac084fdd61be4256f4e95124bad51303a775f523545ad44f19534267b7",
-      "notes": "今日直接背词，支持独立新旧词计划、完成自动打卡、双组统计、居中词卡和拼写对错提示。",
-      "signature": "YOslVK0E9lbdXTi1Ch3u2zfeQwm98mOGVETc2z6XYJvoyZI7uSidfnG+SfImxEybd5pV9mF2e3QjMsAE+l4WQREpcTtqi7PJSVsM+SMAeYmVQbhpcQaVMAvxj2WaQhU7mgHJstKdD5GadxN/5BmI4N+oCXRGyUt4ufpQBfT6lQtcIxqXRIlE88u9uK5bKqgvsy1p4qGuBbXbgWT78riDDcBQSHP23ide8XSA3TKd0hnrud/21w5CIsERCCNz5VYnwJKV+DQJEPJYQ2nUucO+yw/3kQcq8wqQOhMxHdKw13Do+oXCXzmonuIrRUirKge2gHYZ+Ycjg6LLBObAbf1eJugEPnUghPzB+P83gP4rvY2BvTNF5nEAbAiDgJ6fYsDxHjxMA51VY+8Pl90LnjCyYIORSDNLD2gFyPzWZxFiIhz9EAcw085E6jFCWTl8hJD7L3wP/3QwknZ6DBPPu8pblajVZQU0IQH6HYAMxgslUaokVjrrsYVUhZBWLmx4fAN2"
+      "version": "2026.12.29.2",
+      "tag": "v1.7.0",
+      "bytes": 58048561,
+      "sha": "a0854287475f189221f2c778df27587c1691484e8c022cb19eee72eb30a377de",
+      "notes": "拼写快捷键：回车提交，空格不会，再按一次进入下一词。",
+      "signature": "bwWp6svnmZpav4NpZaUthyEEPgBUVt991vyOz2hsfoxw/kDRHbJ36Bhcl7aecxjA0hDKCQlcCqa8urm9eVpZrjmNVc+FFcECrskvEkCbT8pnJcmdVaS9cepXjpWvfoL/FO/aUycSB8PmH2i+kgm60R9L2jPRAz0diIprw1PxIfA1Q8KR2G0LDxZB7nB6YNtSs5v54R+reUX7Sgn7AnTegZsxsQHebd020ncv8OiaI+kOmWmqRim5VqoQirInd6n1CIpKuWAzu91T2MJ3BzYN8bJagZ4d9h1QM5kUSFs4AJstvl5eli0LPv/+/tB0bnHpC+Fkk1pMYo3pbIPTWSShnIi7ci0CV8wViH/vjvrBtQ0P3I9Kf8uYqWUXKg0L8V96htqxYbJUg/7OD2rg0kLc7Hd4obyQwTK2tb1s5uURqnO74XIXfmcWTKSlNqwuIvuNDTYEP0gn4WwyhmtstUU749W5mGLkIFEIKuw8nfjJHMNR1juq0ztvMjlMiF1PjBH7"
     }
   },
   "preview": null
