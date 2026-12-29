@@ -1,5 +1,9 @@
 # 时笺 · 版本记录
 
+## [时笺 1.7.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.1)
+
+在「英语学习 → 词酷 → 背词计划」中预设整组拼写，选择关闭、学完后询问或学完自动开始。保存后两组共用，和「学习设置」同步。自动开始后仍可跳过，打卡不受影响。
+
 ## [时笺 1.7.0](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.0)
 
 词酷和 LongHaul Vocab 拼写支持回车提交、空格标记不会。查看结果后再按一次进入下一词，短语用 Shift + 空格分词。

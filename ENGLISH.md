@@ -1,6 +1,10 @@
-# 时笺 · 英语学习 · 1.7.0
+# 时笺 · 英语学习 · 1.7.1
 
-[下载 1.7.0](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.0)　[返回正式版说明](README.md)
+[下载 1.7.1](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.1)　[返回正式版说明](README.md)
+
+## 1.7.1 更新
+
+在「英语学习 → 词酷 → 背词计划」中预设整组拼写，选择关闭、学完后询问或学完自动开始。保存后两组共用，和「学习设置」同步。自动开始后仍可跳过，打卡不受影响。
 
 ## 1.7.0 更新
 
