@@ -1,5 +1,9 @@
 # 时笺 · 版本记录
 
+## [时笺 1.7.0](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.0)
+
+词酷和 LongHaul Vocab 拼写支持回车提交、空格标记不会。查看结果后再按一次进入下一词，短语用 Shift + 空格分词。
+
 ## [时笺 1.6.10](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.10)
 
 - 在「英语学习 → 今日」直接学词酷和 LongHaul Vocab。两组进度独立，在「词酷 → 背词计划」分别设置每日新词数和复习数。

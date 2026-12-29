@@ -1,6 +1,10 @@
-# 时笺 · 英语学习 · 1.6.10
+# 时笺 · 英语学习 · 1.7.0
 
-[下载 1.6.10](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.6.10)　[返回正式版说明](README.md)
+[下载 1.7.0](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.0)　[返回正式版说明](README.md)
+
+## 1.7.0 更新
+
+词酷和 LongHaul Vocab 拼写支持回车提交、空格标记不会。查看结果后再按一次进入下一词，短语用 Shift + 空格分词。
 
 ## 1.6.10 更新
 
