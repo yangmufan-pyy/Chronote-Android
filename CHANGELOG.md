@@ -1,5 +1,13 @@
 # 时笺 · 版本记录
 
+## [时笺 1.7.3](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.3)
+
+词酷和 LongHaul Vocab 独立打卡。在「英语学习 → 概况」点选学习组，按日期查看新学、复习和首轮拼写正确率。
+
+- 两组分别统计连续和累计天数。完成该组认词即打卡，拼写可选。
+- 首轮正确率按答对数除以已答数计算。「不会」计错，重拼不重复计入，未作答显示「未测试」。
+- 无法可靠拆分新学和复习的历史记录保留通过总数。
+
 ## [时笺 1.7.2](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.2)
 
 词酷和 LongHaul Vocab 可分别设置关闭拼写、学完后询问或自动开始。升级沿用原选择，保留两组学习和拼写记录。 在「英语学习 → 词酷 → 背词计划」或「学习设置」中分别选择并保存。
