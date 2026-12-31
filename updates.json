@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "stable": {
-    "tag": "v1.7.4",
+    "tag": "v1.7.5",
     "android": {
       "variants": {
         "phone": {
-          "version": "1.7.4",
-          "code": 51,
+          "version": "1.7.5",
+          "code": 52,
           "package": "app.chronote.solo",
-          "notes": "修复外刊生成时多段正文被误读成一段的问题。精读校验失败时显示具体原因，可保留草稿并按需修复。请优先更新负责生成的电脑端。",
-          "bytes": 10024274,
-          "sha": "71de3a4744822b42f5dc302a34a50e39dd779eb83fd1637ce9780dc3d54dad68"
+          "notes": "拼写时回车与空格都能提交，留空记为不会，再按一次继续。日程支持指定起止日期每天重复。选择液态玻璃后，可在外观里开启触控和鼠标光影。",
+          "bytes": 10028370,
+          "sha": "546e384746447f75864cd026ce9ce9c9c598db7bd064d87551ddd0008a0446b6"
         },
         "tablet": {
-          "version": "1.7.4",
-          "code": 51,
+          "version": "1.7.5",
+          "code": 52,
           "package": "app.chronote.solo",
-          "notes": "修复外刊生成时多段正文被误读成一段的问题。精读校验失败时显示具体原因，可保留草稿并按需修复。请优先更新负责生成的电脑端。",
-          "bytes": 10024274,
-          "sha": "99b7bd7181fb8578507d295da0a2063abd8aca198e97b880a1774f8f843d64b2"
+          "notes": "拼写时回车与空格都能提交，留空记为不会，再按一次继续。日程支持指定起止日期每天重复。选择液态玻璃后，可在外观里开启触控和鼠标光影。",
+          "bytes": 10028370,
+          "sha": "d14335c3d36ea158d932944d22a1452d7dd33c5ad944be8f487e4dddcb1f04b9"
         }
       },
-      "version": "1.7.4",
-      "code": 51,
+      "version": "1.7.5",
+      "code": 52,
       "package": "app.chronote.solo",
-      "notes": "修复外刊生成时多段正文被误读成一段的问题。精读校验失败时显示具体原因，可保留草稿并按需修复。请优先更新负责生成的电脑端。",
-      "bytes": 10024274,
-      "sha": "723c712ee55f12ee831c8da51a4ab362bab1e3a9722fb9f710a6ada9a5785c76"
+      "notes": "拼写时回车与空格都能提交，留空记为不会，再按一次继续。日程支持指定起止日期每天重复。选择液态玻璃后，可在外观里开启触控和鼠标光影。",
+      "bytes": 10028370,
+      "sha": "9a13d36d280c76a27bc3e93fc06e4af18f0b681e417fa12fb6d88387a730ca6c"
     },
     "windows": {
-      "version": "2026.12.30.2",
-      "tag": "v1.7.4",
-      "bytes": 58052595,
-      "sha": "d17ba81217c9d6dcbdd0455e10c3824c70c275d771d9e445b276cbf110304bf2",
-      "notes": "修复外刊多段内容被误读成一段的问题，保留可读草稿，支持按需修复。",
-      "signature": "arFmw0hr9VHZ+TKVkXNoTFTJ4Qx2hlqtD5oLQnE1JDbEsmisWcfLUiHeCRZsQpJ6YAd/wCyZ01WnNo5Pw6GI3Y4X3Xj8jq1yYZDiDXPisoej7RcG1WNU626zBl2q/qm/mA5y/WhvPLd5ziuFgUEHhIH5fPf0AeXMZOKOhOyHfFvwgz/vnykVdsC5z9MY2AKRFzRLNd6yLL3L8eaCGn0aUMruS+1Ol/cLK2Lt/y0VFfx4hAo1GQloXPzleSP/nu38jY/D53w5CR7pcYdeQtNJVThZIbddtbaS6J/hjNXTtp9hP1IiCqkzHhvzgO5vwnmQKHYCquIE0R7nI22uFft1rHDkNd9995NgHbmNLZ4fTb6GlfxLXxE+7OX+cEGdfncV23z+BhfqIzM6GbPi7Wzj6CqCobJV6fwLVFXJcYp4ufca9nBp+AKDp7u8oYIYUaaiSUUbcksgfgqNJa/ykj0oBclRVhHnIGI96ovv9IsWmsDSgVOEQny9hLHuHwW4AjHh"
+      "version": "2027.01.01.1",
+      "tag": "v1.7.5",
+      "bytes": 58054275,
+      "sha": "cd876eb4ea4fcfed2587af64a14f01e39eafbcd49a4d6a43312b4ebb00e17b2c",
+      "notes": "回车与空格均可提交拼写，日程支持指定日期范围每天重复，液态玻璃新增可选交互光影。",
+      "signature": "bcrxBB70dSMJMkF3f/n+MKoDoIjg8NgXxcFtUEXO9eBO1wK8yaqlb5TfvlWa0Zl/0QDfUJe29SRO/uQHr6RQmKQQ+7t/82VVt1EjVsqfdeuiov+GvpkYdDg1LrD0yIhXdfheYdIy7EtHKX13M3t8U1Q+G1ny7yerfUJMK3Aqy/KGU+nTsb5dbpUgV0g/mqnmtHGUbaoe3I9Kfv5muPu+6vhwgFUSifRoc5/akkJPS8L3zkWNgybF6khRhfGiNN0IdWvbr+n2kBSYG0YS9dqCUnP0edMiti/D40V3JDSTZ4rwZT2eqf7YSfRp16oaOgrU1b9LuoihQTLigHOBMeSQN1MEt5ZQu/+CPtlkC6HP4AcmQq4pViVgB/Tmvg6vwr8BSI9QQHMHFEzlc9EAXp2ynvX89RufPfj6LMjOXL6n51l13HOdu1S/fBc592Nts7PDlHeKJzzvq+nZNNtaaaCPJkZMCd1DQUqbQ4HrcG5PbDyE1i1pGXjnRctFOCn0aITI"
     }
   },
   "preview": null
