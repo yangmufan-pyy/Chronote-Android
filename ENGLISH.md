@@ -1,6 +1,10 @@
-# 时笺 · 英语学习 · 1.7.4
+# 时笺 · 英语学习 · 1.7.5
 
-[下载 1.7.4](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.4)　[返回正式版说明](README.md)
+[下载 1.7.5](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.5)　[返回正式版说明](README.md)
+
+## 1.7.5 更新
+
+词酷和 LongHaul Vocab 的拼写快捷键一致。有内容时按回车或空格提交，留空时记为「不会」。看到反馈后再按任一键继续。两次按键可以混用，按住不连跳。短语用 Shift + 空格分词。
 
 ## 1.7.4 更新
 
