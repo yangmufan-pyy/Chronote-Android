@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "stable": {
-    "tag": "v1.7.5",
+    "tag": "v1.7.6",
     "android": {
       "variants": {
         "phone": {
-          "version": "1.7.5",
-          "code": 52,
+          "version": "1.7.6",
+          "code": 53,
           "package": "app.chronote.solo",
-          "notes": "拼写时回车与空格都能提交，留空记为不会，再按一次继续。日程支持指定起止日期每天重复。选择液态玻璃后，可在外观里开启触控和鼠标光影。",
+          "notes": "液态玻璃改为背景自动缓慢流动，可在外观里调节速度和幅度，实时预览。已移除鼠标跟随和触控涟漪。",
           "bytes": 10028370,
-          "sha": "546e384746447f75864cd026ce9ce9c9c598db7bd064d87551ddd0008a0446b6"
+          "sha": "972d673fd34a7b7d86c7ce1d7d1c8f2257841552793a3ba2672deddde7bb8bba"
         },
         "tablet": {
-          "version": "1.7.5",
-          "code": 52,
+          "version": "1.7.6",
+          "code": 53,
           "package": "app.chronote.solo",
-          "notes": "拼写时回车与空格都能提交，留空记为不会，再按一次继续。日程支持指定起止日期每天重复。选择液态玻璃后，可在外观里开启触控和鼠标光影。",
+          "notes": "液态玻璃改为背景自动缓慢流动，可在外观里调节速度和幅度，实时预览。已移除鼠标跟随和触控涟漪。",
           "bytes": 10028370,
-          "sha": "d14335c3d36ea158d932944d22a1452d7dd33c5ad944be8f487e4dddcb1f04b9"
+          "sha": "d4a3fdad07ec3ea05508452cad2e68b7dcf342e96bf2e35d984b231e465e6f6b"
         }
       },
-      "version": "1.7.5",
-      "code": 52,
+      "version": "1.7.6",
+      "code": 53,
       "package": "app.chronote.solo",
-      "notes": "拼写时回车与空格都能提交，留空记为不会，再按一次继续。日程支持指定起止日期每天重复。选择液态玻璃后，可在外观里开启触控和鼠标光影。",
+      "notes": "液态玻璃改为背景自动缓慢流动，可在外观里调节速度和幅度，实时预览。已移除鼠标跟随和触控涟漪。",
       "bytes": 10028370,
-      "sha": "9a13d36d280c76a27bc3e93fc06e4af18f0b681e417fa12fb6d88387a730ca6c"
+      "sha": "692364a1e92110cf98a908f5d433c6308d90fea5f0e3347b10a48ac08aa5fd7a"
     },
     "windows": {
-      "version": "2027.01.01.1",
-      "tag": "v1.7.5",
-      "bytes": 58054275,
-      "sha": "cd876eb4ea4fcfed2587af64a14f01e39eafbcd49a4d6a43312b4ebb00e17b2c",
-      "notes": "回车与空格均可提交拼写，日程支持指定日期范围每天重复，液态玻璃新增可选交互光影。",
-      "signature": "bcrxBB70dSMJMkF3f/n+MKoDoIjg8NgXxcFtUEXO9eBO1wK8yaqlb5TfvlWa0Zl/0QDfUJe29SRO/uQHr6RQmKQQ+7t/82VVt1EjVsqfdeuiov+GvpkYdDg1LrD0yIhXdfheYdIy7EtHKX13M3t8U1Q+G1ny7yerfUJMK3Aqy/KGU+nTsb5dbpUgV0g/mqnmtHGUbaoe3I9Kfv5muPu+6vhwgFUSifRoc5/akkJPS8L3zkWNgybF6khRhfGiNN0IdWvbr+n2kBSYG0YS9dqCUnP0edMiti/D40V3JDSTZ4rwZT2eqf7YSfRp16oaOgrU1b9LuoihQTLigHOBMeSQN1MEt5ZQu/+CPtlkC6HP4AcmQq4pViVgB/Tmvg6vwr8BSI9QQHMHFEzlc9EAXp2ynvX89RufPfj6LMjOXL6n51l13HOdu1S/fBc592Nts7PDlHeKJzzvq+nZNNtaaaCPJkZMCd1DQUqbQ4HrcG5PbDyE1i1pGXjnRctFOCn0aITI"
+      "version": "2027.01.01.2",
+      "tag": "v1.7.6",
+      "bytes": 58054411,
+      "sha": "d6b95bdcf72720e150452c0be641c5966473ed7bd172d303736ecd974affb4de",
+      "notes": "液态玻璃背景自动缓慢流动，支持自定义速度、幅度和实时预览。已移除鼠标跟随和触控涟漪。",
+      "signature": "Q23cQHtnxLl/Of1i7Ar0XO/gnQq7y3Vm/LHUoVr53rETCJlwTH4CmINXnwlgMfK+p2wGvIV1Ozk9sc5VT4WMAnSq/MJN9Q6+KMBd6A4rEkiFtfOSSDSJvY7fvfj7kV2EeDsTHapl/tdzu7b82Fqvpd0AqpLqbwRVohS6bv3ZmKf8VidVAl9aPddMMhhVnvv/gkJJn31Tfk2/OHpK4RNpOBDl7nwTBiZ3dHGJPXnsg4Od3oH/SX2pI3fvyD+hFSzglBAwEwOgqOAhZBdmc6+euDgsfhY00fbUdHQelg3XtGbY3NCmD9xp6RJcivTlaTfKc18k2h6NAeBNpm/5tDAwOhlAWng0O//4G2+eikKNh/KBXd0Ifo8kolHJvcaDbYRzh/Ms8E/SQQWzulRtVdpyWcYnkUf/PtgZjU6WnaqSaybW7QDh/TR7UqWnNUrrqPda/1PBNZab6C08aBphXRtLbUTaLQyWZo6vzod7JEJlSrkyoHDsnMcL6lMQASvHKDLh"
     }
   },
   "preview": null
