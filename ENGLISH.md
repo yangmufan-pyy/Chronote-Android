@@ -1,6 +1,6 @@
-# 时笺 · 英语学习 · 1.7.5
+# 时笺 · 英语学习 · 1.7.6
 
-[下载 1.7.5](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.5)　[返回正式版说明](README.md)
+[下载 1.7.6](https://github.com/yangmufan-pyy/Chronote-Android/releases/tag/v1.7.6)　[返回正式版说明](README.md)
 
 ## 1.7.5 更新
 
