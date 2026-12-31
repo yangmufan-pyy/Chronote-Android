@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "stable": {
-    "tag": "v1.7.6",
+    "tag": "v1.7.7",
     "android": {
       "variants": {
         "phone": {
-          "version": "1.7.6",
-          "code": 53,
+          "version": "1.7.7",
+          "code": 54,
           "package": "app.chronote.solo",
-          "notes": "液态玻璃改为背景自动缓慢流动，可在外观里调节速度和幅度，实时预览。已移除鼠标跟随和触控涟漪。",
+          "notes": "液态玻璃背景改为随主题配色的柔和渐变，保留速度和幅度调节。设置 → 外观新增独立的液态玻璃组件开关。",
           "bytes": 10028370,
-          "sha": "972d673fd34a7b7d86c7ce1d7d1c8f2257841552793a3ba2672deddde7bb8bba"
+          "sha": "0dfa4871cdc1862f6b95e41b27ff00b17d81f1fc533546e8157d43c83eb79882"
         },
         "tablet": {
-          "version": "1.7.6",
-          "code": 53,
+          "version": "1.7.7",
+          "code": 54,
           "package": "app.chronote.solo",
-          "notes": "液态玻璃改为背景自动缓慢流动，可在外观里调节速度和幅度，实时预览。已移除鼠标跟随和触控涟漪。",
+          "notes": "液态玻璃背景改为随主题配色的柔和渐变，保留速度和幅度调节。设置 → 外观新增独立的液态玻璃组件开关。",
           "bytes": 10028370,
-          "sha": "d4a3fdad07ec3ea05508452cad2e68b7dcf342e96bf2e35d984b231e465e6f6b"
+          "sha": "0258ef86bf0eeac1dab235d09d46910b7526acfafc72f6541e2decd3c46c42d9"
         }
       },
-      "version": "1.7.6",
-      "code": 53,
+      "version": "1.7.7",
+      "code": 54,
       "package": "app.chronote.solo",
-      "notes": "液态玻璃改为背景自动缓慢流动，可在外观里调节速度和幅度，实时预览。已移除鼠标跟随和触控涟漪。",
+      "notes": "液态玻璃背景改为随主题配色的柔和渐变，保留速度和幅度调节。设置 → 外观新增独立的液态玻璃组件开关。",
       "bytes": 10028370,
-      "sha": "692364a1e92110cf98a908f5d433c6308d90fea5f0e3347b10a48ac08aa5fd7a"
+      "sha": "a264736f55c4b2917dcb774c71c860da3084a7bccc7f8013fc127415ee792854"
     },
     "windows": {
-      "version": "2027.01.01.2",
-      "tag": "v1.7.6",
-      "bytes": 58054411,
-      "sha": "d6b95bdcf72720e150452c0be641c5966473ed7bd172d303736ecd974affb4de",
-      "notes": "液态玻璃背景自动缓慢流动，支持自定义速度、幅度和实时预览。已移除鼠标跟随和触控涟漪。",
-      "signature": "Q23cQHtnxLl/Of1i7Ar0XO/gnQq7y3Vm/LHUoVr53rETCJlwTH4CmINXnwlgMfK+p2wGvIV1Ozk9sc5VT4WMAnSq/MJN9Q6+KMBd6A4rEkiFtfOSSDSJvY7fvfj7kV2EeDsTHapl/tdzu7b82Fqvpd0AqpLqbwRVohS6bv3ZmKf8VidVAl9aPddMMhhVnvv/gkJJn31Tfk2/OHpK4RNpOBDl7nwTBiZ3dHGJPXnsg4Od3oH/SX2pI3fvyD+hFSzglBAwEwOgqOAhZBdmc6+euDgsfhY00fbUdHQelg3XtGbY3NCmD9xp6RJcivTlaTfKc18k2h6NAeBNpm/5tDAwOhlAWng0O//4G2+eikKNh/KBXd0Ifo8kolHJvcaDbYRzh/Ms8E/SQQWzulRtVdpyWcYnkUf/PtgZjU6WnaqSaybW7QDh/TR7UqWnNUrrqPda/1PBNZab6C08aBphXRtLbUTaLQyWZo6vzod7JEJlSrkyoHDsnMcL6lMQASvHKDLh"
+      "version": "2027.01.01.3",
+      "tag": "v1.7.7",
+      "bytes": 58058176,
+      "sha": "dd1b04d3c836396440a16c784af4df551fa08a662dc9c7c8b01ab3210c6f9050",
+      "notes": "液态玻璃背景改为随主题配色的柔和渐变，保留速度和幅度调节。设置 → 外观新增独立的液态玻璃组件开关。",
+      "signature": "WLs9zfhuBl9Rk5Syq1vASDiBbGyIJz2ClljfZhIgnAkCAXrg1fIKq9/wogj6myv+G7VFRO+jmGEpuMqrMifbuHOe12wnCgfdEP8Jv6CKsB4hz+hJfsn57gPEq5hhvCjdnA1+Yiea3PV5KLbJzi+HjxOOm49Medlfew8cIk+ZFFxLR3+byevJCIOYf256a8rPZ4o7XM5DmyXb9GB4qe59oe7O6dMS+Bfx3ad74ffUt2VdCAupv6Nduv52MXlUvrAcbdhWNfbhNsGWst9/h7SaQOwGffz0kcUi7xeXSEqYdOKeeQog8MxKowGy7/Ry2jUbu80UPVIARJxXeIcYxeHguOaK+PBZ5tiUcWD20+1dpxkzkEHM0jQGmMbdVWYgHvPDIR5nFsIBltHE4emiBHIpJ0TN2rtUcA2To+c15Q8wMpyAjIptBTWbQHKyVIwZEKfObHRNp5Qj7VzjQKO/5/xlBey/A0v8RInwHhWRG3OWtV3sOnvsu8BNXdF0qXPL7LD4"
     }
   },
   "preview": null
