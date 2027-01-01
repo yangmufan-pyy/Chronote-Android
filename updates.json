@@ -1,40 +1,40 @@
 {
   "schema": 1,
   "stable": {
-    "tag": "v1.7.7",
+    "tag": "v1.7.8",
     "android": {
       "variants": {
         "phone": {
-          "version": "1.7.7",
-          "code": 54,
+          "version": "1.7.8",
+          "code": 55,
           "package": "app.chronote.solo",
-          "notes": "液态玻璃背景改为随主题配色的柔和渐变，保留速度和幅度调节。设置 → 外观新增独立的液态玻璃组件开关。",
-          "bytes": 10028370,
-          "sha": "0dfa4871cdc1862f6b95e41b27ff00b17d81f1fc533546e8157d43c83eb79882"
+          "notes": "液态玻璃背景加入连续推进的波浪和交错舒展的云层。每次启动时波形与节奏略有不同，保留原有速度、幅度和开关设置。",
+          "bytes": 10032466,
+          "sha": "8a88a30c9b712f4392d8b670d223d43753b3a425da20d64ecb555218146cd638"
         },
         "tablet": {
-          "version": "1.7.7",
-          "code": 54,
+          "version": "1.7.8",
+          "code": 55,
           "package": "app.chronote.solo",
-          "notes": "液态玻璃背景改为随主题配色的柔和渐变，保留速度和幅度调节。设置 → 外观新增独立的液态玻璃组件开关。",
-          "bytes": 10028370,
-          "sha": "0258ef86bf0eeac1dab235d09d46910b7526acfafc72f6541e2decd3c46c42d9"
+          "notes": "液态玻璃背景加入连续推进的波浪和交错舒展的云层。每次启动时波形与节奏略有不同，保留原有速度、幅度和开关设置。",
+          "bytes": 10032466,
+          "sha": "144134767400536c99c476e75c71448be8b24662673650b65f2056b56492473f"
         }
       },
-      "version": "1.7.7",
-      "code": 54,
+      "version": "1.7.8",
+      "code": 55,
       "package": "app.chronote.solo",
-      "notes": "液态玻璃背景改为随主题配色的柔和渐变，保留速度和幅度调节。设置 → 外观新增独立的液态玻璃组件开关。",
-      "bytes": 10028370,
-      "sha": "a264736f55c4b2917dcb774c71c860da3084a7bccc7f8013fc127415ee792854"
+      "notes": "液态玻璃背景加入连续推进的波浪和交错舒展的云层。每次启动时波形与节奏略有不同，保留原有速度、幅度和开关设置。",
+      "bytes": 10032466,
+      "sha": "73bfc71150099447f002ab1f33a90dcf743208b44d9b26df35bc56fe0afed2f6"
     },
     "windows": {
-      "version": "2027.01.01.3",
-      "tag": "v1.7.7",
-      "bytes": 58058176,
-      "sha": "dd1b04d3c836396440a16c784af4df551fa08a662dc9c7c8b01ab3210c6f9050",
-      "notes": "液态玻璃背景改为随主题配色的柔和渐变，保留速度和幅度调节。设置 → 外观新增独立的液态玻璃组件开关。",
-      "signature": "WLs9zfhuBl9Rk5Syq1vASDiBbGyIJz2ClljfZhIgnAkCAXrg1fIKq9/wogj6myv+G7VFRO+jmGEpuMqrMifbuHOe12wnCgfdEP8Jv6CKsB4hz+hJfsn57gPEq5hhvCjdnA1+Yiea3PV5KLbJzi+HjxOOm49Medlfew8cIk+ZFFxLR3+byevJCIOYf256a8rPZ4o7XM5DmyXb9GB4qe59oe7O6dMS+Bfx3ad74ffUt2VdCAupv6Nduv52MXlUvrAcbdhWNfbhNsGWst9/h7SaQOwGffz0kcUi7xeXSEqYdOKeeQog8MxKowGy7/Ry2jUbu80UPVIARJxXeIcYxeHguOaK+PBZ5tiUcWD20+1dpxkzkEHM0jQGmMbdVWYgHvPDIR5nFsIBltHE4emiBHIpJ0TN2rtUcA2To+c15Q8wMpyAjIptBTWbQHKyVIwZEKfObHRNp5Qj7VzjQKO/5/xlBey/A0v8RInwHhWRG3OWtV3sOnvsu8BNXdF0qXPL7LD4"
+      "version": "2027.01.01.4",
+      "tag": "v1.7.8",
+      "bytes": 58059276,
+      "sha": "9e66844902b52eb3914608f520e0c59b273d3c75d4f97301e519d4bf3330c6a4",
+      "notes": "液态玻璃背景加入连续推进的波浪和交错舒展的云层。每次启动时波形与节奏略有不同，保留原有速度、幅度和开关设置。",
+      "signature": "Vvmo6T/meEvo/BJufKjGoPirv+vJokJOb1s1NeHVUPI8fGYfebmKbQ+p8dlXo0iqQbbYqIk8cs7HghUaeYf14baidH2joBWmv1OUJmxYxBIX/zbxynORH8ivpefMnZij9cMk0bOJMAsBa/22mDw9isHNYSvlRZ96XVf/GNwiuINKKnJgNkwQGbFI+ziyb4ZiV2tF1ocuPfJg/1RDoiPsYl3K3nRxpwtbyRZR2xRPcm+OHuMT9l0aAl74cX9zoX6oZUt3m1iGlG3vykHqUiukQ9Mf5+g34jFE2gFsUBoxWQ3GkwoKgIWBlxefBbcdCbq4XJc3DTyYa86T1WG+6aryJvzbFpDQQda85vzTu8BxSl28elI+bkThZnhiJmp1+UZRpJcvCK+YvKXScdthtxn2nE50UJKVnEj0osiCthm1/Q6vNw1QXP3oMJ/G5zGHJ/+h5R5MvMv1sO5QF1CvfV0uxEccEgOjEljy1K1QBgi0O+SYVMARS6HKXKkxzxhfm+nn"
     }
   },
   "preview": null
