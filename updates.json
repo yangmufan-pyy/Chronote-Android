@@ -37,5 +37,41 @@
       "signature": "Vvmo6T/meEvo/BJufKjGoPirv+vJokJOb1s1NeHVUPI8fGYfebmKbQ+p8dlXo0iqQbbYqIk8cs7HghUaeYf14baidH2joBWmv1OUJmxYxBIX/zbxynORH8ivpefMnZij9cMk0bOJMAsBa/22mDw9isHNYSvlRZ96XVf/GNwiuINKKnJgNkwQGbFI+ziyb4ZiV2tF1ocuPfJg/1RDoiPsYl3K3nRxpwtbyRZR2xRPcm+OHuMT9l0aAl74cX9zoX6oZUt3m1iGlG3vykHqUiukQ9Mf5+g34jFE2gFsUBoxWQ3GkwoKgIWBlxefBbcdCbq4XJc3DTyYa86T1WG+6aryJvzbFpDQQda85vzTu8BxSl28elI+bkThZnhiJmp1+UZRpJcvCK+YvKXScdthtxn2nE50UJKVnEj0osiCthm1/Q6vNw1QXP3oMJ/G5zGHJ/+h5R5MvMv1sO5QF1CvfV0uxEccEgOjEljy1K1QBgi0O+SYVMARS6HKXKkxzxhfm+nn"
     }
   },
-  "preview": null
+  "preview": {
+    "tag": "v1.7.9-beta.1",
+    "android": {
+      "variants": {
+        "phone": {
+          "version": "1.7.9",
+          "code": 56,
+          "package": "app.chronote.solo",
+          "notes": "1.7.9 Beta 1 · 优化云浪启动过渡与上下栏，新增英美离线发音及词卡自动朗读，LongHaul Vocab 自动准备每日词组，财务新增近一季度和近半年。",
+          "bytes": 12298189,
+          "sha": "27f7fd28fd5e7637115b92d124f8b2476498f3fb0f2442905b39786fecac8a8b"
+        },
+        "tablet": {
+          "version": "1.7.9",
+          "code": 56,
+          "package": "app.chronote.solo",
+          "notes": "1.7.9 Beta 1 · 优化云浪启动过渡与上下栏，新增英美离线发音及词卡自动朗读，LongHaul Vocab 自动准备每日词组，财务新增近一季度和近半年。",
+          "bytes": 12298189,
+          "sha": "0bb1ca802afe79617319a1d70c7049865ec0384be4340ef0b7ee2e9ee52e1938"
+        }
+      },
+      "version": "1.7.9",
+      "code": 56,
+      "package": "app.chronote.solo",
+      "notes": "1.7.9 Beta 1 · 优化云浪启动过渡与上下栏，新增英美离线发音及词卡自动朗读，LongHaul Vocab 自动准备每日词组，财务新增近一季度和近半年。",
+      "bytes": 12298189,
+      "sha": "3283c38bea740ab101a259fed1b03b1522d88e3835d6f5d0b1f7faa4cd7f9249"
+    },
+    "windows": {
+      "version": "2027.01.02.1",
+      "tag": "v1.7.9-beta.1",
+      "bytes": 60324368,
+      "sha": "dfa73bcf3f93a771c9cb341367ed9287e5eb6ba7aac2212999290ff7b4d1e98e",
+      "notes": "1.7.9 Beta 1 · 云浪启动优化、词卡自动朗读、每日精背和财务时间范围",
+      "signature": "MNK5kmlX64ubc6r06qQ6ZlVdVLmeKbuX8apxve0BJPQW1XfII7pB5lkBpsI0MtuZSaCfbuRHQkNrg1hvEcMsXDA9SlnnR1inARXp2QlIe7A1zNYPlVb+1uHWmANEs1LvODMiQwVLHjqnJ9ErFWaQ+QiImyG/qrR8MTfFJWAP7pTtpUGibxPkPs/Vx7H4CW+zd4fhgpW5B71XfQanXmSBirYtn0v6YYOHJMX5rG+ksXwR4mPHHpsD3lqdqzPZ3RVv+xH8jjzFtrd8M8DQ8Wl5omYv/pYPMvrAQbgMm3Uj7ANr/YRUEuES9TyYOkthU2rTIzLP7V/GHC2BhfXwq07iQ7TdFTjc8UO2E36AjH4RLT7ZKd3s92YqUXOkKRYpTpfb4jlqSqhC3riA1TKs4a/aGaT0jv4PweJYiEx0HX37qbWYWXKxyXaxBHmFF+bFKsyynoRILnq2Kokgks4lv53AU5aMvSyVhqNspjtcw6zUKF5TJKNJZb7dRtB/gGwEb9eT"
+    }
+  }
 }
